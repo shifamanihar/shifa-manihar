@@ -1,0 +1,937 @@
+
+/* =========================================================
+   SHIFA MANIHAR — RESPONSIVE NIWAX STYLE HEADER
+   Desktop | Laptop | Tablet | Mobile
+   ========================================================= */
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+/* ================= HEADER ================= */
+
+.nx-header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 82px;
+  z-index: 1000;
+  display: flex;
+  align-items: center;
+  background: linear-gradient(
+    90deg,
+    #32248b 0%,
+    #4b25a3 50%,
+    #2a2484 100%
+  );
+  transition:
+    background 0.35s ease,
+    height 0.35s ease,
+    box-shadow 0.35s ease;
+}
+
+.nx-header.scrolled {
+  height: 74px;
+  background: #fdf2f5;
+  box-shadow: 0 6px 24px rgba(5, 7, 72, 0.08);
+}
+
+.nx-header-container {
+  width: 100%;
+  max-width: 1440px;
+  margin: 0 auto;
+  padding: 0 clamp(16px, 3.5vw, 45px);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+/* ================= LOGO ================= */
+
+.nx-logo {
+  font-family: 'Poppins', sans-serif;
+  font-size: clamp(21px, 2.2vw, 30px);
+  font-weight: 900;
+  letter-spacing: 0.4px;
+  line-height: 1;
+  color: #ffffff;
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+  white-space: nowrap;
+  flex-shrink: 0;
+  transition: color 0.3s ease;
+}
+
+.nx-header.scrolled .nx-logo {
+  color: #050748;
+}
+
+.nx-logo-accent {
+  color: #00d2ff;
+  transition: color 0.3s ease;
+}
+
+.nx-header.scrolled .nx-logo-accent {
+  color: #ff1f8e;
+}
+
+/* ================= NAVIGATION ================= */
+
+.nx-nav-right {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: clamp(12px, 2vw, 28px);
+}
+
+.nx-nav-menu {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: clamp(13px, 1.8vw, 26px);
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.nx-nav-item {
+  list-style: none;
+}
+
+.nx-nav-item a {
+  position: relative;
+  display: inline-block;
+  font-family: 'Poppins', sans-serif;
+  font-size: clamp(11px, 1vw, 14px);
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.4px;
+  color: #ffffff;
+  text-decoration: none;
+  padding: 8px 0;
+  white-space: nowrap;
+  transition: color 0.25s ease;
+}
+
+.nx-header.scrolled .nx-nav-item a {
+  color: #050748;
+}
+
+.nx-nav-item a:hover,
+.nx-nav-item a.active {
+  color: #ffbd84;
+}
+
+.nx-header.scrolled .nx-nav-item a:hover,
+.nx-header.scrolled .nx-nav-item a.active {
+  color: #ff1f8e;
+}
+
+/* Navigation underline */
+
+.nx-nav-item a::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: 1px;
+  width: 0;
+  height: 2px;
+  border-radius: 5px;
+  background: #ff1f8e;
+  transition: width 0.3s ease;
+}
+
+.nx-nav-item a:hover::after,
+.nx-nav-item a.active::after {
+  width: 100%;
+}
+
+/* ================= HEADER ACTIONS ================= */
+
+.nx-header-actions {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  flex-shrink: 0;
+}
+
+/* Call Button */
+
+.nx-call-circle-btn {
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  background: linear-gradient(
+    135deg,
+    #ffbd84 0%,
+    #ff1f8e 100%
+  );
+  color: #ffffff;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  text-decoration: none;
+  box-shadow: 0 8px 20px rgba(255, 31, 142, 0.35);
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+  flex-shrink: 0;
+}
+
+.nx-call-circle-btn svg {
+  width: 17px;
+  height: 17px;
+  fill: #ffffff;
+  display: block;
+}
+
+.nx-call-circle-btn:hover {
+  transform: translateY(-2px) scale(1.04);
+  box-shadow: 0 12px 24px rgba(255, 31, 142, 0.48);
+}
+
+/* Quote Button */
+
+.nx-quote-pill-btn {
+  position: relative;
+  overflow: hidden;
+  padding: 13px 25px;
+  border-radius: 50px;
+  border: none;
+  background: linear-gradient(
+    90deg,
+    #ff1f8e 0%,
+    #f92c8b 65%,
+    #ff5e9c 100%
+  );
+  color: #ffffff;
+  font-family: 'Poppins', sans-serif;
+  font-size: 14px;
+  font-weight: 600;
+  letter-spacing: 0.2px;
+  cursor: pointer;
+  white-space: nowrap;
+  box-shadow: 0 10px 25px rgba(255, 31, 142, 0.35);
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.nx-quote-pill-btn::after {
+  content: "";
+  position: absolute;
+  top: -16px;
+  right: -12px;
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.16);
+  pointer-events: none;
+}
+
+.nx-quote-pill-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 14px 28px rgba(255, 31, 142, 0.46);
+}
+
+/* ================= HAMBURGER ================= */
+
+.nx-mobile-toggle {
+  display: none;
+  align-items: center;
+  justify-content: center;
+  width: 42px;
+  height: 42px;
+  padding: 5px;
+  background: transparent;
+  border: none;
+  color: #ffffff;
+  cursor: pointer;
+  flex-shrink: 0;
+}
+
+.nx-mobile-toggle svg {
+  width: 25px;
+  height: 25px;
+}
+
+.nx-header.scrolled .nx-mobile-toggle {
+  color: #050748;
+}
+
+/* =========================================================
+   TABLET & MOBILE NAVIGATION
+   ========================================================= */
+
+@media (max-width: 1100px) {
+  .nx-header-container {
+    padding-left: 24px;
+    padding-right: 24px;
+  }
+
+  .nx-nav-right {
+    gap: 15px;
+  }
+
+  .nx-nav-menu {
+    gap: 15px;
+  }
+
+  .nx-nav-item a {
+    font-size: 11px;
+  }
+
+  .nx-quote-pill-btn {
+    padding: 11px 18px;
+    font-size: 12px;
+  }
+}
+
+/* ================= TABLET ================= */
+
+@media (max-width: 992px) {
+  .nx-header {
+    height: 76px;
+  }
+
+  .nx-header.scrolled {
+    height: 70px;
+  }
+
+  .nx-mobile-toggle {
+    display: inline-flex;
+  }
+
+  .nx-nav-right {
+    gap: 12px;
+  }
+
+  .nx-nav-menu {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    width: 100%;
+    max-height: calc(100vh - 76px);
+    overflow-y: auto;
+    overflow-x: hidden;
+
+    background: #fdf2f5;
+    flex-direction: column;
+    align-items: stretch;
+    justify-content: flex-start;
+
+    padding: 18px 28px 24px;
+    gap: 0;
+
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.12);
+
+    opacity: 0;
+    visibility: hidden;
+    pointer-events: none;
+
+    transform: translateY(-12px);
+    transition:
+      opacity 0.3s ease,
+      transform 0.3s ease,
+      visibility 0.3s ease;
+  }
+
+  .nx-nav-menu.open {
+    opacity: 1;
+    visibility: visible;
+    pointer-events: auto;
+    transform: translateY(0);
+  }
+
+  .nx-nav-item {
+    width: 100%;
+  }
+
+  .nx-nav-item a {
+    display: block;
+    width: 100%;
+    padding: 13px 0;
+    font-size: 14px;
+    color: #050748;
+    border-bottom: 1px solid rgba(5, 7, 72, 0.07);
+  }
+
+  .nx-nav-item a:hover,
+  .nx-nav-item a.active {
+    color: #ff1f8e;
+  }
+
+  .nx-nav-item a::after {
+    display: none;
+  }
+
+  .nx-header.scrolled .nx-nav-menu {
+    top: 100%;
+  }
+}
+
+/* ================= MOBILE ================= */
+
+@media (max-width: 600px) {
+  .nx-header {
+    height: 70px;
+  }
+
+  .nx-header.scrolled {
+    height: 66px;
+  }
+
+  .nx-header-container {
+    padding: 0 15px;
+    gap: 8px;
+  }
+
+  .nx-logo {
+    font-size: clamp(19px, 5vw, 23px);
+    letter-spacing: 0;
+  }
+
+  .nx-nav-right {
+    gap: 8px;
+  }
+
+  .nx-header-actions {
+    gap: 9px;
+  }
+
+  .nx-call-circle-btn {
+    width: 38px;
+    height: 38px;
+  }
+
+  .nx-call-circle-btn svg {
+    width: 15px;
+    height: 15px;
+  }
+
+  .nx-quote-pill-btn {
+    padding: 10px 13px;
+    font-size: 11px;
+  }
+
+  .nx-mobile-toggle {
+    width: 34px;
+    height: 38px;
+  }
+
+  .nx-mobile-toggle svg {
+    width: 23px;
+    height: 23px;
+  }
+
+  .nx-nav-menu {
+    padding: 15px 22px 22px;
+  }
+}
+
+/* ================= SMALL MOBILE ================= */
+
+@media (max-width: 380px) {
+  .nx-header-container {
+    padding: 0 10px;
+    gap: 5px;
+  }
+
+  .nx-logo {
+    font-size: 18px;
+  }
+
+  .nx-header-actions {
+    gap: 6px;
+  }
+
+  .nx-call-circle-btn {
+    width: 34px;
+    height: 34px;
+  }
+
+  .nx-quote-pill-btn {
+    padding: 9px 10px;
+    font-size: 10px;
+  }
+
+  .nx-mobile-toggle {
+    width: 30px;
+  }
+
+  .nx-mobile-toggle svg {
+    width: 21px;
+    height: 21px;
+  }
+}
+
+/* =========================================================
+   WRITE A MESSAGE MODAL
+   ========================================================= */
+
+.nx-quote-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 2000;
+
+  background: rgba(10, 12, 35, 0.72);
+  backdrop-filter: blur(4px);
+  -webkit-backdrop-filter: blur(4px);
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  padding: 18px;
+  overflow-y: auto;
+}
+
+.nx-quote-modal {
+  background: #ffffff;
+  width: 100%;
+  max-width: 490px;
+  max-height: calc(100vh - 36px);
+  overflow-y: auto;
+
+  border-radius: 12px;
+  padding: 30px 32px 32px;
+
+  position: relative;
+  box-shadow: 0 25px 60px rgba(0, 0, 0, 0.32);
+}
+
+.nx-quote-modal-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 22px;
+}
+
+.nx-quote-modal-header h3 {
+  font-family: 'Poppins', sans-serif;
+  font-size: 22px;
+  font-weight: 700;
+  color: #050748;
+  margin: 0;
+}
+
+.nx-modal-close-btn {
+  background: none;
+  border: none;
+  font-size: 28px;
+  line-height: 1;
+  color: #94a3b8;
+  cursor: pointer;
+  padding: 2px 6px;
+  flex-shrink: 0;
+}
+
+.nx-modal-close-btn:hover {
+  color: #050748;
+}
+
+/* ================= FORM ================= */
+
+.nx-msg-form-group {
+  width: 100%;
+  margin-bottom: 14px;
+}
+
+.nx-msg-input,
+.nx-msg-textarea {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  padding: 13px 15px;
+
+  border: 1px solid #e2e8f0;
+  border-radius: 6px;
+
+  font-family: 'Open Sans', sans-serif;
+  font-size: 14px;
+  color: #050748;
+  background: #ffffff;
+
+  outline: none;
+  box-sizing: border-box;
+}
+
+.nx-msg-input::placeholder,
+.nx-msg-textarea::placeholder {
+  color: #7c849b;
+}
+
+.nx-msg-input:focus,
+.nx-msg-textarea:focus {
+  border-color: #ff1f8e;
+  box-shadow: 0 0 0 3px rgba(255, 31, 142, 0.1);
+}
+
+.nx-msg-textarea {
+  min-height: 110px;
+  resize: vertical;
+}
+
+.nx-msg-submit-btn {
+  width: 100%;
+  margin-top: 8px;
+  padding: 14px 24px;
+
+  border: none;
+  border-radius: 50px;
+
+  background: linear-gradient(
+    90deg,
+    #ffbd84 0%,
+    #ff4788 55%,
+    #ff1f8e 100%
+  );
+
+  color: #ffffff;
+  font-family: 'Poppins', sans-serif;
+  font-size: 15px;
+  font-weight: 600;
+
+  cursor: pointer;
+
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+
+  box-shadow: 0 10px 24px rgba(255, 31, 142, 0.3);
+  transition: transform 0.25s ease;
+}
+
+.nx-msg-submit-btn:hover {
+  transform: translateY(-2px);
+}
+
+/* ================= MODAL MOBILE ================= */
+
+@media (max-width: 600px) {
+  .nx-quote-overlay {
+    padding: 12px;
+    align-items: center;
+  }
+
+  .nx-quote-modal {
+    max-width: 100%;
+    max-height: calc(100dvh - 24px);
+    padding: 24px 20px 25px;
+    border-radius: 10px;
+  }
+
+  .nx-quote-modal-header {
+    margin-bottom: 18px;
+  }
+
+  .nx-quote-modal-header h3 {
+    font-size: 19px;
+  }
+
+  .nx-msg-input,
+  .nx-msg-textarea {
+    font-size: 14px;
+    padding: 12px 13px;
+  }
+
+  .nx-msg-form-group {
+    margin-bottom: 12px;
+  }
+
+  .nx-msg-submit-btn {
+    padding: 13px 20px;
+    font-size: 14px;
+  }
+}
+
+@media (max-width: 360px) {
+  .nx-quote-modal {
+    padding: 20px 15px;
+  }
+
+  .nx-quote-modal-header h3 {
+    font-size: 17px;
+  }
+}
+
+/* ================= ACCESSIBILITY ================= */
+
+@media (prefers-reduced-motion: reduce) {
+  .nx-header,
+  .nx-logo,
+  .nx-nav-menu,
+  .nx-nav-item a,
+  .nx-call-circle-btn,
+  .nx-quote-pill-btn,
+  .nx-msg-submit-btn {
+    transition: none !important;
+  }
+}
+
+/* =========================================================
+   SHIFA MANIHAR — FINAL THEME TOGGLE & DARK MODE CSS
+   ========================================================= */
+
+/* ================= PREMIUM THEME TOGGLE ================= */
+
+.nx-theme-toggle {
+  position: relative;
+  width: 44px;
+  height: 44px;
+  padding: 0;
+  flex-shrink: 0;
+
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  border: none;
+  border-radius: 50%;
+
+  background: linear-gradient(
+    135deg,
+    #ffbd84 0%,
+    #ff1f8e 100%
+  );
+
+  color: #ffffff;
+  cursor: pointer;
+  outline: none;
+
+  box-shadow: 0 8px 20px rgba(255, 31, 142, 0.35);
+
+  transition:
+    transform 0.3s ease,
+    box-shadow 0.3s ease,
+    filter 0.3s ease;
+}
+
+.nx-theme-toggle:hover {
+  transform: translateY(-2px) scale(1.04);
+  box-shadow: 0 12px 24px rgba(255, 31, 142, 0.48);
+  filter: brightness(1.05);
+}
+
+.nx-theme-toggle:active {
+  transform: scale(0.94);
+}
+
+.nx-theme-toggle:focus-visible {
+  outline: 2px solid #ffbd84;
+  outline-offset: 4px;
+}
+
+.nx-theme-toggle-track {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.nx-theme-toggle-icon {
+  width: 20px;
+  height: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: transform 0.4s ease;
+}
+
+.nx-theme-toggle-icon svg {
+  width: 100%;
+  height: 100%;
+  fill: #ffffff;
+  display: block;
+}
+
+.nx-theme-toggle:hover .nx-theme-toggle-icon {
+  transform: rotate(18deg);
+}
+
+/* Same gradient in every header state */
+
+.nx-header.scrolled .nx-theme-toggle,
+:root[data-theme="dark"] .nx-header .nx-theme-toggle,
+:root[data-theme="dark"] .nx-header.scrolled .nx-theme-toggle {
+  background: linear-gradient(
+    135deg,
+    #ffbd84 0%,
+    #ff1f8e 100%
+  );
+  color: #ffffff;
+}
+
+/* ================= DARK THEME — HEADER ================= */
+
+:root[data-theme="dark"] .nx-header {
+  background: linear-gradient(
+    100deg,
+    #111326 0%,
+    #191b35 50%,
+    #111326 100%
+  );
+  box-shadow: 0 5px 24px rgba(0, 0, 0, 0.22);
+}
+
+:root[data-theme="dark"] .nx-header.scrolled {
+  background: #15172b;
+  box-shadow: 0 6px 25px rgba(0, 0, 0, 0.3);
+}
+
+/* Logo */
+
+:root[data-theme="dark"] .nx-header .nx-logo,
+:root[data-theme="dark"] .nx-header.scrolled .nx-logo {
+  color: #f5f2ff;
+}
+
+:root[data-theme="dark"] .nx-header .nx-logo-accent,
+:root[data-theme="dark"] .nx-header.scrolled .nx-logo-accent {
+  color: #ff7ab6;
+}
+
+/* Navigation */
+
+:root[data-theme="dark"] .nx-header .nx-nav-item a,
+:root[data-theme="dark"] .nx-header.scrolled .nx-nav-item a {
+  color: #e7e5f0;
+}
+
+:root[data-theme="dark"] .nx-header .nx-nav-item a:hover,
+:root[data-theme="dark"] .nx-header .nx-nav-item a.active,
+:root[data-theme="dark"] .nx-header.scrolled .nx-nav-item a:hover,
+:root[data-theme="dark"] .nx-header.scrolled .nx-nav-item a.active {
+  color: #ff7ab6;
+}
+
+:root[data-theme="dark"] .nx-nav-item a::after {
+  background: #ff7ab6;
+}
+
+/* Hamburger */
+
+:root[data-theme="dark"] .nx-header .nx-mobile-toggle,
+:root[data-theme="dark"] .nx-header.scrolled .nx-mobile-toggle {
+  color: #f5f2ff;
+}
+
+/* ================= DARK MOBILE NAVIGATION ================= */
+
+@media (max-width: 992px) {
+  :root[data-theme="dark"] .nx-header .nx-nav-menu {
+    background: #191b32;
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.3);
+  }
+
+  :root[data-theme="dark"] .nx-header .nx-nav-item a,
+  :root[data-theme="dark"] .nx-header.scrolled .nx-nav-item a {
+    color: #e7e5f0;
+    border-bottom-color: rgba(255, 255, 255, 0.09);
+  }
+
+  :root[data-theme="dark"] .nx-header .nx-nav-item a:hover,
+  :root[data-theme="dark"] .nx-header .nx-nav-item a.active {
+    color: #ff7ab6;
+  }
+}
+
+/* ================= DARK MESSAGE MODAL ================= */
+
+:root[data-theme="dark"] .nx-quote-overlay {
+  background: rgba(3, 5, 18, 0.84);
+}
+
+:root[data-theme="dark"] .nx-quote-modal {
+  background: #191b30;
+  box-shadow: 0 25px 60px rgba(0, 0, 0, 0.5);
+}
+
+:root[data-theme="dark"] .nx-quote-modal-header h3 {
+  color: #f5f2ff;
+}
+
+:root[data-theme="dark"] .nx-modal-close-btn {
+  color: #a8a9bd;
+}
+
+:root[data-theme="dark"] .nx-modal-close-btn:hover {
+  color: #ff7ab6;
+}
+
+:root[data-theme="dark"] .nx-msg-input,
+:root[data-theme="dark"] .nx-msg-textarea {
+  background: #22243c;
+  border-color: #383a55;
+  color: #f5f2ff;
+}
+
+:root[data-theme="dark"] .nx-msg-input::placeholder,
+:root[data-theme="dark"] .nx-msg-textarea::placeholder {
+  color: #a3a5bb;
+}
+
+:root[data-theme="dark"] .nx-msg-input:focus,
+:root[data-theme="dark"] .nx-msg-textarea:focus {
+  border-color: #ff7ab6;
+  box-shadow: 0 0 0 3px rgba(255, 122, 182, 0.12);
+}
+
+/* ================= RESPONSIVE TOGGLE ================= */
+
+@media (max-width: 1100px) {
+  .nx-theme-toggle {
+    width: 39px;
+    height: 39px;
+  }
+
+  .nx-theme-toggle-icon {
+    width: 19px;
+    height: 19px;
+  }
+}
+
+@media (max-width: 600px) {
+  .nx-header-actions {
+    gap: 8px;
+  }
+
+  .nx-theme-toggle {
+    width: 35px;
+    height: 35px;
+  }
+
+  .nx-theme-toggle-icon {
+    width: 17px;
+    height: 17px;
+  }
+}
+
+@media (max-width: 380px) {
+  .nx-header-actions {
+    gap: 5px;
+  }
+
+  .nx-theme-toggle {
+    width: 31px;
+    height: 31px;
+  }
+
+  .nx-theme-toggle-icon {
+    width: 15px;
+    height: 15px;
+  }
+}
+
+/* ================= ACCESSIBILITY ================= */
+
+@media (prefers-reduced-motion: reduce) {
+  .nx-theme-toggle,
+  .nx-theme-toggle-icon {
+    transition: none !important;
+  }
+}

@@ -1,0 +1,1262 @@
+
+/* =====================================================================
+   EXACT NIWAX THEME FOOTER CSS (100% ALL-DEVICE RESPONSIVE)
+   ===================================================================== */
+
+.nx-footer-wrapper {
+  position: relative;
+  width: 100%;
+  overflow-x: hidden;
+  background: #ffffff;
+  box-sizing: border-box;
+}
+
+.nx-footer-wrapper *,
+.nx-footer-wrapper *::before,
+.nx-footer-wrapper *::after {
+  box-sizing: border-box;
+}
+
+/* =========================================================
+   TOP GRADIENT CTA BANNER
+   ========================================================= */
+
+.nx-footer-cta-banner {
+  position: relative;
+  padding: 85px 24px;
+  background: linear-gradient(135deg, #32248b 0%, #4b25a3 48%, #e60072 100%);
+  text-align: center;
+  color: #ffffff;
+  overflow: hidden;
+}
+
+.nx-footer-cta-banner::before {
+  content: "";
+  position: absolute;
+  top: -60px;
+  left: -60px;
+  width: 240px;
+  height: 240px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.06);
+  pointer-events: none;
+}
+
+.nx-footer-cta-banner::after {
+  content: "";
+  position: absolute;
+  bottom: -80px;
+  right: -40px;
+  width: 300px;
+  height: 300px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.06);
+  pointer-events: none;
+}
+
+.nx-footer-cta-inner {
+  position: relative;
+  z-index: 2;
+  max-width: 760px;
+  margin: 0 auto;
+}
+
+.nx-footer-cta-kicker {
+  display: block;
+  font-family: 'Poppins', sans-serif;
+  font-size: 13.5px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 1.4px;
+  color: #ffbd84;
+  margin-bottom: 12px;
+}
+
+.nx-footer-cta-heading {
+  font-family: 'Poppins', sans-serif;
+  font-size: clamp(25px, 3.6vw, 42px);
+  font-weight: 700;
+  color: #ffffff;
+  line-height: 1.24;
+  margin: 0 0 28px;
+}
+
+.nx-footer-estimate-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 15px 36px;
+  border-radius: 50px;
+  border: 2px solid #ffffff;
+  background: #ffffff;
+  color: #050748;
+  font-family: 'Poppins', sans-serif;
+  font-size: 15px;
+  font-weight: 700;
+  cursor: pointer;
+  box-shadow: 0 14px 32px rgba(0, 0, 0, 0.22);
+  transition: all 0.25s ease;
+}
+
+.nx-footer-estimate-btn:hover {
+  background: transparent;
+  color: #ffffff;
+  transform: translateY(-2px);
+}
+
+.nx-footer-quick-call {
+  margin-top: 20px;
+  font-family: 'Open Sans', sans-serif;
+  font-size: 15px;
+  color: rgba(255, 255, 255, 0.9);
+}
+
+.nx-footer-quick-call a {
+  color: #ffbd84;
+  font-family: 'Poppins', sans-serif;
+  font-weight: 600;
+  text-decoration: none;
+  margin-left: 6px;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.nx-footer-quick-call a:hover {
+  text-decoration: underline;
+}
+
+/* =========================================================
+   MAIN 4-COLUMN FOOTER AREA
+   ========================================================= */
+
+.nx-footer-main {
+  padding: 75px 0 55px;
+  background: linear-gradient(180deg, #fdf2f5 0%, #fafbff 100%);
+  border-top: 1px solid #f5dce4;
+}
+
+.nx-footer-container {
+  max-width: 1200px;
+  width: 100%;
+  margin: 0 auto;
+  padding: 0 24px;
+  box-sizing: border-box;
+}
+
+.nx-footer-grid {
+  display: grid;
+  grid-template-columns:
+    minmax(0, 1.35fr)
+    minmax(0, 1.1fr)
+    minmax(0, 0.75fr)
+    minmax(0, 0.95fr);
+  gap: 40px;
+}
+
+.nx-footer-logo {
+  font-family: 'Poppins', sans-serif;
+  font-size: clamp(22px, 2.2vw, 27px);
+  font-weight: 900;
+  letter-spacing: 0.4px;
+  color: #050748;
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+  flex-wrap: wrap;
+  margin-bottom: 14px;
+}
+
+.nx-footer-logo span {
+  color: #ff1f8e;
+}
+
+.nx-footer-about {
+  font-family: 'Open Sans', sans-serif;
+  font-size: 14.5px;
+  line-height: 1.72;
+  color: #6a6a8e;
+  margin: 0 0 22px;
+}
+
+.nx-footer-resume-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.nx-footer-cv-preview-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  padding: 10px 18px;
+  border-radius: 50px;
+  border: none;
+  background: linear-gradient(90deg, #ff1f8e 0%, #f92c8b 65%, #ff5e9c 100%);
+  color: #ffffff;
+  font-family: 'Poppins', sans-serif;
+  font-size: 13px;
+  font-weight: 600;
+  text-decoration: none;
+  cursor: pointer;
+  box-shadow: 0 8px 20px rgba(255, 31, 142, 0.26);
+  transition: transform 0.2s ease;
+}
+
+.nx-footer-cv-preview-btn:hover {
+  transform: translateY(-2px);
+  color: #ffffff;
+}
+
+.nx-footer-cv-download-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  padding: 9px 18px;
+  border-radius: 50px;
+  border: 1.5px solid #050748;
+  background: #ffffff;
+  color: #050748;
+  font-family: 'Poppins', sans-serif;
+  font-size: 13px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: all 0.2s ease;
+}
+
+.nx-footer-cv-download-btn:hover {
+  background: #050748;
+  color: #ffffff;
+  transform: translateY(-2px);
+}
+
+.nx-footer-col-title {
+  font-family: 'Poppins', sans-serif;
+  font-size: 18px;
+  font-weight: 700;
+  color: #050748;
+  margin: 0 0 20px;
+}
+
+.nx-footer-contact-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.nx-footer-contact-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+}
+
+.nx-footer-contact-icon {
+  width: 36px;
+  height: 36px;
+  border-radius: 10px;
+  background: #ffffff;
+  color: #ff1f8e;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 6px 16px rgba(5, 7, 72, 0.06);
+  flex-shrink: 0;
+  margin-top: 2px;
+}
+
+.nx-footer-contact-text span {
+  display: block;
+  font-family: 'Poppins', sans-serif;
+  font-size: 12px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.4px;
+  color: #050748;
+  margin-bottom: 2px;
+}
+
+.nx-footer-contact-text a,
+.nx-footer-contact-text p {
+  font-family: 'Open Sans', sans-serif;
+  font-size: 14px;
+  color: #6a6a8e;
+  text-decoration: none;
+  margin: 0;
+  line-height: 1.5;
+  word-break: break-word;
+  overflow-wrap: anywhere;
+  transition: color 0.2s ease;
+}
+
+.nx-footer-contact-text a:hover {
+  color: #e60072;
+}
+
+.nx-footer-links-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 11px;
+}
+
+.nx-footer-links-list a {
+  font-family: 'Open Sans', sans-serif;
+  font-size: 14.5px;
+  color: #6a6a8e;
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  transition: color 0.2s ease, transform 0.2s ease;
+  overflow-wrap: anywhere;
+}
+
+.nx-footer-links-list a:hover {
+  color: #e60072;
+  transform: translateX(4px);
+}
+
+/* =========================================================
+   BOTTOM SOCIAL & COPYRIGHT BAR
+   ========================================================= */
+
+.nx-footer-bottom {
+  background: #ffffff;
+  border-top: 1px solid #eef1f7;
+  padding: 24px 0;
+  margin-top: 45px;
+}
+
+/* Current JSX social links wrapper */
+
+.nx-footer-social-links {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 14px;
+}
+
+.nx-footer-social-links a {
+  min-width: 42px;
+  min-height: 42px;
+  padding: 0 16px;
+  border-radius: 50px;
+  background: #fdf2f5;
+  border: 1px solid #f5d8e2;
+  color: #050748;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-family: 'Poppins', sans-serif;
+  font-size: 13px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: all 0.25s ease;
+}
+
+.nx-footer-social-links a:hover {
+  background: linear-gradient(135deg, #ff1f8e 0%, #673ab7 100%);
+  border-color: transparent;
+  color: #ffffff;
+  transform: translateY(-3px);
+  box-shadow: 0 8px 18px rgba(255, 31, 142, 0.28);
+}
+
+/* Copyright paragraph in current JSX */
+
+.nx-footer-bottom p {
+  font-family: 'Open Sans', sans-serif;
+  font-size: 14px;
+  color: #6a6a8e;
+  margin: 18px 0 0;
+  text-align: center;
+  line-height: 1.6;
+}
+
+.nx-footer-bottom p span {
+  color: #050748;
+  font-weight: 700;
+}
+
+/* Original social and copyright classes */
+
+.nx-footer-bottom-inner {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 24px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 18px;
+  box-sizing: border-box;
+}
+
+.nx-footer-socials {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.nx-social-circle {
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  background: #fdf2f5;
+  border: 1px solid #f5d8e2;
+  color: #050748;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  text-decoration: none;
+  transition: all 0.25s ease;
+}
+
+.nx-social-circle:hover {
+  background: linear-gradient(135deg, #ff1f8e 0%, #673ab7 100%);
+  border-color: transparent;
+  color: #ffffff;
+  transform: translateY(-3px);
+  box-shadow: 0 8px 18px rgba(255, 31, 142, 0.28);
+}
+
+.nx-footer-copyright {
+  font-family: 'Open Sans', sans-serif;
+  font-size: 14px;
+  color: #6a6a8e;
+  margin: 0;
+}
+
+.nx-footer-copyright strong {
+  color: #050748;
+  font-weight: 600;
+}
+
+/* =========================================================
+   RESUME & MESSAGE MODALS
+   ========================================================= */
+
+.nx-footer-modal-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(5, 7, 30, 0.78);
+  backdrop-filter: blur(5px);
+  -webkit-backdrop-filter: blur(5px);
+  z-index: 2900;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 16px;
+  box-sizing: border-box;
+  overflow-y: auto;
+}
+
+.nx-footer-resume-modal {
+  position: relative;
+  background: #ffffff;
+  width: 100%;
+  max-width: 860px;
+  max-height: 92vh;
+  border-radius: 12px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  box-shadow: 0 25px 65px rgba(0, 0, 0, 0.45);
+}
+
+/* Resume modal heading */
+
+.nx-footer-resume-modal h3 {
+  font-family: 'Poppins', sans-serif;
+  font-size: 18px;
+  font-weight: 700;
+  color: #050748;
+  padding: 16px 22px;
+  margin: 0;
+  background: #fdf2f5;
+  border-bottom: 1px solid #f1d5de;
+}
+
+/* Resume iframe from current JSX */
+
+.nx-footer-resume-modal iframe {
+  width: 100%;
+  height: 520px;
+  min-height: 250px;
+  border: none;
+  background: #f8fafc;
+  display: block;
+  flex: 1;
+}
+
+/* Resume download link */
+
+.nx-footer-resume-modal > a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  align-self: flex-start;
+  margin: 14px 20px;
+  padding: 10px 20px;
+  border-radius: 50px;
+  background: linear-gradient(90deg, #ff1f8e 0%, #f92c8b 65%, #ff5e9c 100%);
+  color: #ffffff;
+  font-family: 'Poppins', sans-serif;
+  font-size: 13px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: transform 0.2s ease;
+}
+
+.nx-footer-resume-modal > a:hover {
+  transform: translateY(-2px);
+}
+
+/* Modal close button */
+
+.nx-footer-modal-close {
+  position: absolute;
+  top: 10px;
+  right: 15px;
+  z-index: 5;
+  background: none;
+  border: none;
+  font-size: 28px;
+  line-height: 1;
+  color: #64748b;
+  cursor: pointer;
+  padding: 4px;
+}
+
+.nx-footer-modal-close:hover {
+  color: #050748;
+}
+
+/* Original modal header classes */
+
+.nx-footer-modal-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 15px 22px;
+  background: #fdf2f5;
+  border-bottom: 1px solid #f1d5de;
+}
+
+.nx-footer-modal-header h3 {
+  font-family: 'Poppins', sans-serif;
+  font-size: clamp(15px, 1.8vw, 18px);
+  font-weight: 700;
+  color: #050748;
+  margin: 0;
+}
+
+.nx-footer-modal-actions {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.nx-footer-resume-body {
+  padding: 16px;
+  background: #f8fafc;
+  flex: 1;
+}
+
+.nx-footer-resume-iframe {
+  width: 100%;
+  height: 520px;
+  border: 1px solid #e2e8f0;
+  border-radius: 8px;
+  background: #ffffff;
+  display: block;
+}
+
+/* =========================================================
+   MESSAGE MODAL
+   ========================================================= */
+
+.nx-footer-quote-modal {
+  position: relative;
+  background: #ffffff;
+  width: 100%;
+  max-width: 480px;
+  max-height: 92vh;
+  overflow-y: auto;
+  border-radius: 12px;
+  padding: 28px 30px 32px;
+  box-shadow: 0 25px 60px rgba(0, 0, 0, 0.35);
+}
+
+/* Current JSX heading */
+
+.nx-footer-quote-modal h3 {
+  font-family: 'Poppins', sans-serif;
+  font-size: 22px;
+  font-weight: 700;
+  color: #050748;
+  margin: 0 35px 20px 0;
+}
+
+/* Current JSX form */
+
+.nx-footer-quote-modal form {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  width: 100%;
+}
+
+.nx-footer-quote-modal input:not([type="hidden"]):not([name="_honey"]),
+.nx-footer-quote-modal textarea {
+  width: 100%;
+  padding: 13px 16px;
+  border: 1px solid #e2e8f0;
+  border-radius: 6px;
+  font-family: 'Open Sans', sans-serif;
+  font-size: 14.5px;
+  color: #050748;
+  background: #ffffff;
+  outline: none;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.nx-footer-quote-modal input:focus,
+.nx-footer-quote-modal textarea:focus {
+  border-color: #ff1f8e;
+  box-shadow: 0 0 0 3px rgba(255, 31, 142, 0.1);
+}
+
+.nx-footer-quote-modal textarea {
+  min-height: 110px;
+  resize: vertical;
+}
+
+.nx-footer-quote-modal input::placeholder,
+.nx-footer-quote-modal textarea::placeholder {
+  color: #9292a8;
+}
+
+/* Current JSX submit button */
+
+.nx-footer-quote-modal form button[type="submit"] {
+  width: 100%;
+  margin-top: 6px;
+  padding: 14px 24px;
+  border: none;
+  border-radius: 50px;
+  background: linear-gradient(90deg, #ffbd84 0%, #ff4788 55%, #ff1f8e 100%);
+  color: #ffffff;
+  font-family: 'Poppins', sans-serif;
+  font-size: 15.5px;
+  font-weight: 600;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  box-shadow: 0 10px 24px rgba(255, 31, 142, 0.3);
+  transition: transform 0.25s ease;
+}
+
+.nx-footer-quote-modal form button[type="submit"]:hover {
+  transform: translateY(-2px);
+}
+
+/* Original modal form classes */
+
+.nx-footer-quote-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 20px;
+}
+
+.nx-footer-quote-top h3 {
+  font-family: 'Poppins', sans-serif;
+  font-size: 22px;
+  font-weight: 700;
+  color: #050748;
+  margin: 0;
+}
+
+.nx-footer-form-group {
+  margin-bottom: 14px;
+}
+
+.nx-footer-input,
+.nx-footer-textarea {
+  width: 100%;
+  padding: 13px 16px;
+  border: 1px solid #e2e8f0;
+  border-radius: 6px;
+  font-family: 'Open Sans', sans-serif;
+  font-size: 14.5px;
+  color: #050748;
+  background: #ffffff;
+  outline: none;
+  box-sizing: border-box;
+}
+
+.nx-footer-input:focus,
+.nx-footer-textarea:focus {
+  border-color: #ff1f8e;
+  box-shadow: 0 0 0 3px rgba(255, 31, 142, 0.1);
+}
+
+.nx-footer-textarea {
+  min-height: 110px;
+  resize: vertical;
+}
+
+.nx-footer-submit-btn {
+  width: 100%;
+  margin-top: 6px;
+  padding: 14px 24px;
+  border: none;
+  border-radius: 50px;
+  background: linear-gradient(90deg, #ffbd84 0%, #ff4788 55%, #ff1f8e 100%);
+  color: #ffffff;
+  font-family: 'Poppins', sans-serif;
+  font-size: 15.5px;
+  font-weight: 600;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  box-shadow: 0 10px 24px rgba(255, 31, 142, 0.3);
+  transition: transform 0.25s ease;
+}
+
+.nx-footer-submit-btn:hover {
+  transform: translateY(-2px);
+}
+
+/* =========================================================
+   TABLET RESPONSIVE - 1024px
+   ========================================================= */
+
+@media (max-width: 1024px) {
+  .nx-footer-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 36px 28px;
+  }
+
+  .nx-footer-container {
+    max-width: 900px;
+  }
+}
+
+/* =========================================================
+   SMALL TABLETS - 768px
+   ========================================================= */
+
+@media (max-width: 768px) {
+  .nx-footer-cta-banner {
+    padding: 70px 22px;
+  }
+
+  .nx-footer-main {
+    padding: 60px 0 45px;
+  }
+
+  .nx-footer-grid {
+    gap: 32px 24px;
+  }
+
+  .nx-footer-container {
+    padding: 0 22px;
+  }
+
+  .nx-footer-resume-modal {
+    max-width: 95%;
+  }
+
+  .nx-footer-resume-modal iframe {
+    height: 430px;
+  }
+}
+
+/* =========================================================
+   MOBILE RESPONSIVE - 640px
+   ========================================================= */
+
+@media (max-width: 640px) {
+  .nx-footer-cta-banner {
+    padding: 65px 18px;
+  }
+
+  .nx-footer-cta-heading {
+    font-size: clamp(25px, 6vw, 34px);
+  }
+
+  .nx-footer-main {
+    padding: 55px 0 42px;
+  }
+
+  .nx-footer-container {
+    padding: 0 18px;
+  }
+
+  .nx-footer-grid {
+    grid-template-columns: 1fr;
+    gap: 32px;
+  }
+
+  .nx-footer-resume-actions {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .nx-footer-cv-preview-btn,
+  .nx-footer-cv-download-btn {
+    width: 100%;
+  }
+
+  .nx-footer-bottom {
+    margin-top: 32px;
+  }
+
+  .nx-footer-bottom-inner {
+    flex-direction: column;
+    justify-content: center;
+    text-align: center;
+    padding: 0 18px;
+  }
+
+  .nx-footer-socials {
+    justify-content: center;
+    flex-wrap: wrap;
+  }
+
+  .nx-footer-social-links {
+    gap: 10px;
+  }
+
+  .nx-footer-social-links a {
+    padding: 0 14px;
+  }
+
+  .nx-footer-resume-iframe {
+    height: 360px;
+  }
+
+  .nx-footer-resume-modal iframe {
+    height: 360px;
+  }
+
+  .nx-footer-quote-modal {
+    padding: 22px 20px 26px;
+  }
+
+  .nx-footer-quote-modal h3 {
+    font-size: 20px;
+  }
+
+  .nx-footer-quick-call {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+  }
+
+  .nx-footer-quick-call a {
+    margin-left: 0;
+  }
+}
+
+/* =========================================================
+   SMALL MOBILE DEVICES - 480px
+   ========================================================= */
+
+@media (max-width: 480px) {
+  .nx-footer-cta-banner {
+    padding: 55px 15px;
+  }
+
+  .nx-footer-cta-kicker {
+    font-size: 12px;
+  }
+
+  .nx-footer-cta-heading {
+    font-size: 25px;
+    line-height: 1.35;
+  }
+
+  .nx-footer-estimate-btn {
+    width: 100%;
+    max-width: 260px;
+    padding: 14px 24px;
+  }
+
+  .nx-footer-main {
+    padding: 45px 0 35px;
+  }
+
+  .nx-footer-container {
+    padding: 0 15px;
+  }
+
+  .nx-footer-logo {
+    font-size: 23px;
+  }
+
+  .nx-footer-about {
+    font-size: 14px;
+  }
+
+  .nx-footer-col-title {
+    font-size: 17px;
+    margin-bottom: 16px;
+  }
+
+  .nx-footer-contact-item {
+    gap: 10px;
+  }
+
+  .nx-footer-contact-icon {
+    width: 34px;
+    height: 34px;
+  }
+
+  .nx-footer-contact-text a,
+  .nx-footer-contact-text p {
+    font-size: 13px;
+  }
+
+  .nx-footer-links-list a {
+    font-size: 14px;
+  }
+
+  .nx-footer-social-links {
+    gap: 8px;
+  }
+
+  .nx-footer-social-links a {
+    min-width: 38px;
+    min-height: 38px;
+    padding: 0 12px;
+    font-size: 12px;
+  }
+
+  .nx-footer-bottom p {
+    font-size: 12px;
+  }
+
+  .nx-footer-modal-overlay {
+    padding: 10px;
+  }
+
+  .nx-footer-resume-modal,
+  .nx-footer-quote-modal {
+    max-height: 94vh;
+    border-radius: 10px;
+  }
+
+  .nx-footer-resume-modal iframe {
+    height: 300px;
+  }
+
+  .nx-footer-resume-modal h3 {
+    font-size: 15px;
+    padding: 15px 40px 15px 15px;
+  }
+
+  .nx-footer-quote-modal {
+    padding: 22px 16px;
+  }
+
+  .nx-footer-quote-modal h3 {
+    font-size: 19px;
+  }
+
+  .nx-footer-modal-close {
+    font-size: 25px;
+  }
+}
+
+/* =========================================================
+   EXTRA SMALL DEVICES - 360px
+   ========================================================= */
+
+@media (max-width: 360px) {
+  .nx-footer-cta-heading {
+    font-size: 23px;
+  }
+
+  .nx-footer-logo {
+    font-size: 21px;
+  }
+
+  .nx-footer-container {
+    padding: 0 12px;
+  }
+
+  .nx-footer-social-links a {
+    padding: 0 10px;
+    font-size: 11px;
+  }
+
+  .nx-footer-resume-modal iframe {
+    height: 260px;
+  }
+
+  .nx-footer-quote-modal {
+    padding: 20px 13px;
+  }
+}
+
+/* =========================================================
+   ACCESSIBILITY - REDUCED MOTION
+   ========================================================= */
+
+@media (prefers-reduced-motion: reduce) {
+  .nx-footer-wrapper *,
+  .nx-footer-wrapper *::before,
+  .nx-footer-wrapper *::after {
+    scroll-behavior: auto !important;
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+  }
+}
+
+
+/* =========================================================
+   DARK MODE — SHIFNEX FOOTER
+   Original layout, gradients and responsive design preserved
+   ========================================================= */
+
+/* Main Footer */
+:root[data-theme="dark"] .nx-footer-wrapper {
+  background: #101014;
+}
+
+/* CTA Banner — Original Gradient Preserved */
+:root[data-theme="dark"] .nx-footer-cta-banner {
+  color: #ffffff;
+}
+
+/* CTA Button */
+:root[data-theme="dark"] .nx-footer-estimate-btn {
+  background: #ffffff;
+  color: #050748;
+  border-color: #ffffff;
+}
+
+:root[data-theme="dark"] .nx-footer-estimate-btn:hover {
+  background: transparent;
+  color: #ffffff;
+}
+
+/* =========================================================
+   MAIN FOOTER AREA
+   ========================================================= */
+
+:root[data-theme="dark"] .nx-footer-main {
+  background: linear-gradient(
+    180deg,
+    #211923 0%,
+    #17151e 100%
+  );
+  border-top-color: rgba(255, 255, 255, 0.1);
+}
+
+/* Brand Logo */
+:root[data-theme="dark"] .nx-footer-logo {
+  color: #ffffff;
+}
+
+:root[data-theme="dark"] .nx-footer-logo span {
+  color: #ff5b9f;
+}
+
+/* About Description */
+:root[data-theme="dark"] .nx-footer-about {
+  color: #b9b3c0;
+}
+
+/* Resume Preview Button — Original Gradient Preserved */
+:root[data-theme="dark"] .nx-footer-cv-preview-btn {
+  color: #ffffff;
+}
+
+/* Resume Download Button */
+:root[data-theme="dark"] .nx-footer-cv-download-btn {
+  background: #292936;
+  border-color: #8170e8;
+  color: #e9e4ef;
+}
+
+:root[data-theme="dark"] .nx-footer-cv-download-btn:hover {
+  background: #8170e8;
+  border-color: #8170e8;
+  color: #ffffff;
+}
+
+/* Footer Column Headings */
+:root[data-theme="dark"] .nx-footer-col-title {
+  color: #ffffff;
+}
+
+/* Contact Icons */
+:root[data-theme="dark"] .nx-footer-contact-icon {
+  background: #292936;
+  color: #ff6bad;
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.2);
+}
+
+/* Contact Labels */
+:root[data-theme="dark"] .nx-footer-contact-text span {
+  color: #e9e4ef;
+}
+
+/* Contact Details */
+:root[data-theme="dark"] .nx-footer-contact-text a,
+:root[data-theme="dark"] .nx-footer-contact-text p {
+  color: #b9b3c0;
+}
+
+:root[data-theme="dark"] .nx-footer-contact-text a:hover {
+  color: #ff6bad;
+}
+
+/* Footer Navigation Links */
+:root[data-theme="dark"] .nx-footer-links-list a {
+  color: #b9b3c0;
+}
+
+:root[data-theme="dark"] .nx-footer-links-list a:hover {
+  color: #ff6bad;
+}
+
+/* =========================================================
+   SOCIAL & COPYRIGHT BAR
+   ========================================================= */
+
+:root[data-theme="dark"] .nx-footer-bottom {
+  background: #101014;
+  border-top-color: rgba(255, 255, 255, 0.1);
+}
+
+/* Social Links */
+:root[data-theme="dark"] .nx-footer-social-links a,
+:root[data-theme="dark"] .nx-social-circle {
+  background: #252530;
+  border-color: #414150;
+  color: #e9e4ef;
+}
+
+:root[data-theme="dark"] .nx-footer-social-links a:hover,
+:root[data-theme="dark"] .nx-social-circle:hover {
+  background: linear-gradient(135deg, #ff1f8e 0%, #673ab7 100%);
+  border-color: transparent;
+  color: #ffffff;
+}
+
+/* Copyright */
+:root[data-theme="dark"] .nx-footer-bottom p,
+:root[data-theme="dark"] .nx-footer-copyright {
+  color: #aaa4b2;
+}
+
+:root[data-theme="dark"] .nx-footer-bottom p span,
+:root[data-theme="dark"] .nx-footer-copyright strong {
+  color: #ffffff;
+}
+
+/* =========================================================
+   RESUME MODAL
+   ========================================================= */
+
+:root[data-theme="dark"] .nx-footer-resume-modal {
+  background: #191922;
+}
+
+/* Resume Modal Heading */
+:root[data-theme="dark"] .nx-footer-resume-modal h3,
+:root[data-theme="dark"] .nx-footer-modal-header {
+  background: #29202c;
+  border-bottom-color: rgba(255, 255, 255, 0.12);
+  color: #ffffff;
+}
+
+:root[data-theme="dark"] .nx-footer-modal-header h3 {
+  color: #ffffff;
+}
+
+/* Resume Viewer Background */
+:root[data-theme="dark"] .nx-footer-resume-body {
+  background: #12121a;
+}
+
+:root[data-theme="dark"] .nx-footer-resume-modal iframe,
+:root[data-theme="dark"] .nx-footer-resume-iframe {
+  background: #ffffff;
+}
+
+/* Modal Close Button */
+:root[data-theme="dark"] .nx-footer-modal-close {
+  color: #d0c9da;
+}
+
+:root[data-theme="dark"] .nx-footer-modal-close:hover {
+  color: #ff5b9f;
+}
+
+/* =========================================================
+   MESSAGE / QUOTE MODAL
+   ========================================================= */
+
+:root[data-theme="dark"] .nx-footer-quote-modal {
+  background: #191922;
+}
+
+/* Modal Heading */
+:root[data-theme="dark"] .nx-footer-quote-modal h3,
+:root[data-theme="dark"] .nx-footer-quote-top h3 {
+  color: #ffffff;
+}
+
+/* Form Inputs */
+:root[data-theme="dark"] .nx-footer-quote-modal input:not([type="hidden"]):not([name="_honey"]),
+:root[data-theme="dark"] .nx-footer-quote-modal textarea,
+:root[data-theme="dark"] .nx-footer-input,
+:root[data-theme="dark"] .nx-footer-textarea {
+  background: #252530;
+  border-color: #414150;
+  color: #ffffff;
+}
+
+/* Input Placeholders */
+:root[data-theme="dark"] .nx-footer-quote-modal input::placeholder,
+:root[data-theme="dark"] .nx-footer-quote-modal textarea::placeholder,
+:root[data-theme="dark"] .nx-footer-input::placeholder,
+:root[data-theme="dark"] .nx-footer-textarea::placeholder {
+  color: #aaa4b2;
+}
+
+/* Input Focus */
+:root[data-theme="dark"] .nx-footer-quote-modal input:focus,
+:root[data-theme="dark"] .nx-footer-quote-modal textarea:focus,
+:root[data-theme="dark"] .nx-footer-input:focus,
+:root[data-theme="dark"] .nx-footer-textarea:focus {
+  border-color: #ff4788;
+  box-shadow: 0 0 0 3px rgba(255, 71, 136, 0.15);
+}
+
+/* Submit Buttons — Original Gradient Preserved */
+:root[data-theme="dark"] .nx-footer-quote-modal form button[type="submit"],
+:root[data-theme="dark"] .nx-footer-submit-btn {
+  color: #ffffff;
+}

@@ -1,0 +1,764 @@
+/* =========================================================
+   EXACT 1:1 NIWAX ABOUT SECTION CSS (COMPACT AVATAR + SNAPSHOT CARD)
+   ========================================================= */
+
+.nx-about-section {
+  position: relative;
+  padding: 110px 0;
+  background-color: #ffffff;
+  overflow-x: hidden;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.nx-about-container {
+  max-width: 1180px;
+  width: 100%;
+  margin: 0 auto;
+  padding: 0 28px;
+  display: grid;
+  grid-template-columns: minmax(0, 480px) minmax(0, 1fr);
+  gap: 64px;
+  align-items: center;
+  box-sizing: border-box;
+}
+
+/* =========================================================
+   LEFT COLUMN: COMPACT CIRCULAR AVATAR + PROFILE HIGHLIGHTS CARD
+   ========================================================= */
+.nx-about-media-wrap {
+  position: relative;
+  width: 100%;
+  max-width: 480px;
+  box-sizing: border-box;
+}
+
+.nx-about-dots-decor {
+  position: absolute;
+  top: -30px;
+  left: -34px;
+  width: 130px;
+  height: 105px;
+  background-image: radial-gradient(#d8dee9 2.6px, transparent 2.6px);
+  background-size: 16px 16px;
+  z-index: 1;
+  pointer-events: none;
+}
+
+.nx-about-stripes-decor {
+  position: absolute;
+  bottom: -26px;
+  right: -24px;
+  width: 105px;
+  height: 105px;
+  border-radius: 50%;
+  background: repeating-linear-gradient(
+    -45deg,
+    #e6ebf5,
+    #e6ebf5 3px,
+    transparent 3px,
+    transparent 9px
+  );
+  z-index: 1;
+  pointer-events: none;
+}
+
+/* Elegant Profile Snapshot Card */
+.nx-about-profile-card {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+  border-radius: 16px;
+  padding: 30px 28px;
+  background: linear-gradient(180deg, #fff5f8 0%, #ffffff 48%, #f8faff 100%);
+  border: 1px solid rgba(5, 7, 72, 0.08);
+  box-shadow: 0 22px 50px rgba(5, 7, 72, 0.09);
+  box-sizing: border-box;
+}
+
+.nx-about-profile-card::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 4px;
+  border-radius: 16px 16px 0 0;
+  background: linear-gradient(90deg, #ff1f8e 0%, #673ab7 55%, #20c9e7 100%);
+}
+
+/* Top Row: Small Circular Photo + Name/Status */
+.nx-profile-top-row {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  padding-bottom: 22px;
+  margin-bottom: 22px;
+  border-bottom: 1px solid #eef1f7;
+}
+
+.nx-avatar-ring {
+  width: 112px;
+  height: 112px;
+  border-radius: 50%;
+  padding: 3.5px;
+  background: linear-gradient(135deg, #ff1f8e 0%, #673ab7 55%, #20c9e7 100%);
+  box-shadow: 0 10px 24px rgba(255, 31, 142, 0.22);
+  flex-shrink: 0;
+}
+
+.nx-avatar-ring img {
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  object-fit: cover;
+  object-position: center top;
+  background: #ffffff;
+  border: 2.5px solid #ffffff;
+  display: block;
+  box-sizing: border-box;
+}
+
+.nx-profile-badge-info {
+  text-align: left;
+  min-width: 0;
+}
+
+.nx-status-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-family: 'Poppins', sans-serif;
+  font-size: 11px;
+  font-weight: 600;
+  color: #059669;
+  background: #ecfdf5;
+  padding: 4px 11px;
+  border-radius: 50px;
+  margin-bottom: 8px;
+}
+
+.nx-status-dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: #10b981;
+}
+
+.nx-profile-badge-info h3 {
+  font-family: 'Poppins', sans-serif;
+  font-size: 20px;
+  font-weight: 700;
+  color: #050748;
+  margin: 0 0 3px;
+  line-height: 1.25;
+}
+
+.nx-profile-badge-info p {
+  font-family: 'Open Sans', sans-serif;
+  font-size: 13.5px;
+  color: #6a6a8e;
+  margin: 0;
+}
+
+/* 2x2 Highlights Tiles Inside Card */
+.nx-profile-highlights-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+  margin-bottom: 20px;
+  text-align: left;
+}
+
+.nx-highlight-tile {
+  background: #ffffff;
+  border: 1px solid #eef2f8;
+  border-radius: 12px;
+  padding: 13px 14px;
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  box-shadow: 0 6px 16px rgba(5, 7, 72, 0.03);
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.nx-highlight-tile:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 22px rgba(5, 7, 72, 0.08);
+}
+
+.nx-tile-icon {
+  width: 38px;
+  height: 38px;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.nx-tile-icon.pink {
+  background: #fdf2f5;
+  color: #e60072;
+}
+
+.nx-tile-icon.purple {
+  background: #f3e8ff;
+  color: #673ab7;
+}
+
+.nx-tile-icon.cyan {
+  background: #e0f7fa;
+  color: #0284c7;
+}
+
+.nx-tile-icon.amber {
+  background: #fff7ed;
+  color: #ea580c;
+}
+
+.nx-highlight-tile strong {
+  display: block;
+  font-family: 'Poppins', sans-serif;
+  font-size: 13.5px;
+  font-weight: 700;
+  color: #050748;
+  line-height: 1.25;
+}
+
+.nx-highlight-tile span {
+  display: block;
+  font-family: 'Open Sans', sans-serif;
+  font-size: 11.5px;
+  color: #6a6a8e;
+  line-height: 1.3;
+  margin-top: 2px;
+}
+
+/* Bottom Tech Pills Strip */
+.nx-profile-stack-bar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  justify-content: center;
+  padding-top: 16px;
+  border-top: 1px dashed #e2e8f0;
+}
+
+.nx-profile-stack-bar span {
+  font-family: 'Poppins', sans-serif;
+  font-size: 11.5px;
+  font-weight: 600;
+  color: #050748;
+  background: #f4f7fc;
+  padding: 5px 12px;
+  border-radius: 50px;
+}
+
+/* =========================================================
+   RIGHT COLUMN: KICKER, NAME, SUBTITLE, QUOTE BIO & CTA
+   ========================================================= */
+.nx-about-content {
+  position: relative;
+  z-index: 2;
+  min-width: 0;
+}
+
+.nx-about-kicker {
+  display: block;
+  font-family: 'Poppins', sans-serif;
+  font-size: 14px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  color: #e60072;
+  margin-bottom: 10px;
+}
+
+.nx-about-name {
+  font-family: 'Poppins', sans-serif;
+  font-size: clamp(28px, 3.4vw, 42px);
+  font-weight: 700;
+  color: #050748;
+  line-height: 1.2;
+  margin: 0 0 10px;
+  word-wrap: break-word;
+}
+
+.nx-about-role {
+  font-family: 'Poppins', sans-serif;
+  font-size: clamp(14.5px, 1.5vw, 16.5px);
+  font-weight: 700;
+  color: #52527a;
+  line-height: 1.45;
+  margin: 0 0 24px;
+}
+
+.nx-about-quote-text {
+  font-family: 'Open Sans', sans-serif;
+  font-size: clamp(14.5px, 1.3vw, 16px);
+  line-height: 1.78;
+  color: #6a6a8e;
+  margin: 0 0 32px;
+}
+
+.nx-quote-mark {
+  display: inline-flex;
+  color: #52527a;
+  vertical-align: middle;
+}
+
+.nx-quote-mark.open {
+  margin-right: 7px;
+}
+
+.nx-quote-mark.close {
+  margin-left: 7px;
+}
+
+/* Explore Resume Button */
+.nx-explore-resume-btn {
+  position: relative;
+  overflow: hidden;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 14px 32px;
+  border: none;
+  border-radius: 50px;
+  background: linear-gradient(90deg, #673ab7 0%, #3f6ad8 100%);
+  color: #ffffff;
+  font-family: 'Poppins', sans-serif;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  box-shadow: 0 12px 26px rgba(63, 106, 216, 0.32);
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.nx-explore-resume-btn::after {
+  content: "";
+  position: absolute;
+  top: -15px;
+  right: -12px;
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.16);
+  pointer-events: none;
+}
+
+.nx-explore-resume-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 16px 32px rgba(63, 106, 216, 0.44);
+}
+
+/* =========================================================
+   RESUME PREVIEW & DOWNLOAD MODAL (RESPONSIVE)
+   ========================================================= */
+.nx-resume-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(5, 7, 35, 0.78);
+  backdrop-filter: blur(5px);
+  z-index: 2600;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 16px;
+  box-sizing: border-box;
+}
+
+.nx-resume-modal {
+  background: #ffffff;
+  width: 100%;
+  max-width: 880px;
+  max-height: 92vh;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 25px 65px rgba(0, 0, 0, 0.4);
+  display: flex;
+  flex-direction: column;
+}
+
+.nx-resume-modal-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 16px 24px;
+  background: #fdf2f5;
+  border-bottom: 1px solid #f1d5de;
+}
+
+.nx-resume-modal-header h3 {
+  font-family: 'Poppins', sans-serif;
+  font-size: clamp(15px, 1.8vw, 19px);
+  font-weight: 700;
+  color: #050748;
+  margin: 0;
+}
+
+.nx-resume-header-actions {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-shrink: 0;
+}
+
+.nx-resume-download-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  padding: 9px 20px;
+  border-radius: 50px;
+  background: linear-gradient(90deg, #ff1f8e 0%, #ff5e9c 100%);
+  color: #ffffff;
+  font-family: 'Poppins', sans-serif;
+  font-size: 13.5px;
+  font-weight: 600;
+  text-decoration: none;
+  white-space: nowrap;
+  box-shadow: 0 6px 16px rgba(255, 31, 142, 0.3);
+  transition: transform 0.2s ease;
+}
+
+.nx-resume-download-btn:hover {
+  transform: translateY(-1px);
+  color: #ffffff;
+}
+
+.nx-resume-close-btn {
+  background: none;
+  border: none;
+  font-size: 28px;
+  line-height: 1;
+  color: #64748b;
+  cursor: pointer;
+  padding: 0 4px;
+}
+
+.nx-resume-close-btn:hover {
+  color: #050748;
+}
+
+.nx-resume-viewer-body {
+  padding: 16px;
+  background: #f8fafc;
+  overflow-y: auto;
+  flex: 1;
+}
+
+.nx-resume-iframe {
+  width: 100%;
+  height: 540px;
+  border: 1px solid #e2e8f0;
+  border-radius: 8px;
+  background: #ffffff;
+  display: block;
+}
+
+.nx-resume-modal-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 14px 24px;
+  background: #ffffff;
+  border-top: 1px solid #e2e8f0;
+}
+
+.nx-resume-footer-note {
+  font-family: 'Open Sans', sans-serif;
+  font-size: 13.5px;
+  color: #6a6a8e;
+}
+
+/* =========================================================
+   ALL-DEVICE RESPONSIVE BREAKPOINTS
+   ========================================================= */
+@media (max-width: 1199px) {
+  .nx-about-container {
+    grid-template-columns: minmax(0, 440px) minmax(0, 1fr);
+    gap: 44px;
+  }
+}
+
+@media (max-width: 992px) {
+  .nx-about-section {
+padding: 85px 0;
+}
+.nx-about-container {
+grid-template-columns: 1fr;
+gap: 44px;
+text-align: center;
+}
+.nx-about-media-wrap {
+margin: 0 auto;
+max-width: 480px;
+}
+.nx-about-dots-decor {
+top: -20px;
+left: -18px;
+width: 105px;
+height: 85px;
+}
+.nx-about-stripes-decor {
+bottom: -18px;
+right: -14px;
+width: 85px;
+height: 85px;
+}
+.nx-explore-resume-btn {
+margin: 0 auto;
+}
+.nx-resume-iframe {
+height: 460px;
+}
+}
+@media (max-width: 767px) {
+.nx-about-section {
+padding: 70px 0;
+}
+.nx-about-container {
+padding: 0 20px;
+gap: 36px;
+}
+.nx-about-profile-card {
+padding: 24px 20px;
+}
+.nx-avatar-ring {
+width: 96px;
+height: 96px;
+}
+.nx-resume-modal-header {
+padding: 14px 16px;
+flex-wrap: wrap;
+}
+.nx-resume-viewer-body {
+padding: 12px;
+}
+.nx-resume-iframe {
+height: 380px;
+}
+.nx-resume-modal-footer {
+flex-direction: column;
+text-align: center;
+padding: 14px 16px;
+}
+}
+@media (max-width: 480px) {
+.nx-about-section {
+padding: 60px 0;
+}
+.nx-about-container {
+padding: 0 16px;
+gap: 30px;
+}
+.nx-about-dots-decor,
+.nx-about-stripes-decor {
+display: none;
+}
+.nx-profile-top-row {
+flex-direction: column;
+text-align: center;
+gap: 14px;
+}
+.nx-profile-badge-info {
+text-align: center;
+}
+.nx-profile-highlights-grid {
+grid-template-columns: 1fr;
+gap: 10px;
+}
+.nx-about-quote-text {
+text-align: left;
+margin-bottom: 26px;
+}
+.nx-explore-resume-btn {
+width: 100%;
+padding: 13px 24px;
+font-size: 14.5px;
+}
+.nx-resume-download-btn {
+padding: 8px 14px;
+font-size: 12.5px;
+}
+.nx-resume-iframe {
+height: 320px;
+}
+}
+
+
+/* =========================================================
+   DARK MODE — ABOUT SECTION
+   Original layout and gradients preserved
+   ========================================================= */
+
+/* Main About Background */
+:root[data-theme="dark"] .nx-about-section {
+  background-color: #101014;
+}
+
+/* Decorative Elements */
+:root[data-theme="dark"] .nx-about-dots-decor {
+  background-image: radial-gradient(#454052 2.6px, transparent 2.6px);
+}
+
+:root[data-theme="dark"] .nx-about-stripes-decor {
+  background: repeating-linear-gradient(
+    -45deg,
+    #35313e,
+    #35313e 3px,
+    transparent 3px,
+    transparent 9px
+  );
+}
+
+/* Profile Snapshot Card */
+:root[data-theme="dark"] .nx-about-profile-card {
+  background: linear-gradient(
+    180deg,
+    #29202c 0%,
+    #1b1b25 48%,
+    #191e2a 100%
+  );
+  border-color: rgba(255, 255, 255, 0.1);
+  box-shadow: 0 22px 50px rgba(0, 0, 0, 0.3);
+}
+
+/* Profile Top Row */
+:root[data-theme="dark"] .nx-profile-top-row {
+  border-bottom-color: rgba(255, 255, 255, 0.12);
+}
+
+:root[data-theme="dark"] .nx-avatar-ring img {
+  background-color: #252530;
+  border-color: #252530;
+}
+
+/* Profile Information */
+:root[data-theme="dark"] .nx-profile-badge-info h3 {
+  color: #ffffff;
+}
+
+:root[data-theme="dark"] .nx-profile-badge-info p {
+  color: #b9b3c0;
+}
+
+/* Status Badge */
+:root[data-theme="dark"] .nx-status-pill {
+  background-color: rgba(16, 185, 129, 0.13);
+  color: #34d399;
+}
+
+/* Highlight Tiles */
+:root[data-theme="dark"] .nx-highlight-tile {
+  background-color: #252530;
+  border-color: rgba(255, 255, 255, 0.09);
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.16);
+}
+
+:root[data-theme="dark"] .nx-highlight-tile:hover {
+  box-shadow: 0 10px 22px rgba(0, 0, 0, 0.3);
+}
+
+:root[data-theme="dark"] .nx-highlight-tile strong {
+  color: #f5f2f5;
+}
+
+:root[data-theme="dark"] .nx-highlight-tile span {
+  color: #b9b3c0;
+}
+
+/* Highlight Icon Backgrounds */
+:root[data-theme="dark"] .nx-tile-icon.pink {
+  background-color: rgba(230, 0, 114, 0.15);
+  color: #ff6bad;
+}
+
+:root[data-theme="dark"] .nx-tile-icon.purple {
+  background-color: rgba(103, 58, 183, 0.2);
+  color: #b99aff;
+}
+
+:root[data-theme="dark"] .nx-tile-icon.cyan {
+  background-color: rgba(2, 132, 199, 0.16);
+  color: #55c9f0;
+}
+
+:root[data-theme="dark"] .nx-tile-icon.amber {
+  background-color: rgba(234, 88, 12, 0.16);
+  color: #ffad70;
+}
+
+/* Technology Stack Pills */
+:root[data-theme="dark"] .nx-profile-stack-bar {
+  border-top-color: rgba(255, 255, 255, 0.16);
+}
+
+:root[data-theme="dark"] .nx-profile-stack-bar span {
+  background-color: #292936;
+  color: #e9e4ef;
+}
+
+/* Right Column Typography */
+:root[data-theme="dark"] .nx-about-name {
+  color: #ffffff;
+}
+
+:root[data-theme="dark"] .nx-about-role {
+  color: #c3b9d6;
+}
+
+:root[data-theme="dark"] .nx-about-quote-text {
+  color: #b9b3c0;
+}
+
+:root[data-theme="dark"] .nx-quote-mark {
+  color: #d0c4e5;
+}
+
+/* Resume Modal */
+:root[data-theme="dark"] .nx-resume-modal {
+  background-color: #191922;
+}
+
+:root[data-theme="dark"] .nx-resume-modal-header {
+  background-color: #29202c;
+  border-bottom-color: rgba(255, 255, 255, 0.12);
+}
+
+:root[data-theme="dark"] .nx-resume-modal-header h3 {
+  color: #ffffff;
+}
+
+:root[data-theme="dark"] .nx-resume-close-btn {
+  color: #c4bdca;
+}
+
+:root[data-theme="dark"] .nx-resume-close-btn:hover {
+  color: #ffffff;
+}
+
+/* Resume Viewer */
+:root[data-theme="dark"] .nx-resume-viewer-body {
+  background-color: #12121a;
+}
+
+:root[data-theme="dark"] .nx-resume-iframe {
+  background-color: #ffffff;
+  border-color: #414150;
+}
+
+/* Resume Footer */
+:root[data-theme="dark"] .nx-resume-modal-footer {
+  background-color: #191922;
+  border-top-color: rgba(255, 255, 255, 0.12);
+}
+
+:root[data-theme="dark"] .nx-resume-footer-note {
+  color: #b9b3c0;
+}

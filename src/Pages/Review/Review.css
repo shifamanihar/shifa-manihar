@@ -1,0 +1,829 @@
+
+/* =========================================================
+   SHIFNEX — PREMIUM CERTIFICATE SHOWCASE
+   INFINITE HORIZONTAL CAROUSEL
+   DESKTOP: 6 COLUMNS × 3 ROWS
+   TABLET & MOBILE: RESPONSIVE
+   ========================================================= */
+
+.nx-review-section {
+  position: relative;
+  padding: 100px 0 95px;
+  background: linear-gradient(
+    180deg,
+    #fff5f8 0%,
+    #fcf8fb 50%,
+    #ffffff 100%
+  );
+  overflow: hidden;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.nx-review-container {
+  max-width: 1440px;
+  width: 100%;
+  margin: 0 auto;
+  padding: 0 24px;
+  box-sizing: border-box;
+}
+
+/* ================= HEADER ================= */
+
+.nx-review-header {
+  text-align: center;
+  max-width: 740px;
+  margin: 0 auto 52px;
+}
+
+.nx-review-kicker {
+  display: block;
+  font-family: 'Poppins', sans-serif;
+  font-size: 14px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 1.2px;
+  color: #e60072;
+  margin-bottom: 10px;
+}
+
+.nx-review-title {
+  font-family: 'Poppins', sans-serif;
+  font-size: clamp(26px, 3.4vw, 40px);
+  font-weight: 700;
+  color: #050748;
+  margin: 0 0 12px;
+  line-height: 1.25;
+}
+
+.nx-review-title span {
+  color: #e60072;
+}
+
+.nx-review-subtitle {
+  font-family: 'Open Sans', sans-serif;
+  font-size: 15.5px;
+  line-height: 1.68;
+  color: #6a6a8e;
+  margin: 0;
+}
+
+/* =========================================================
+   INFINITE CERTIFICATE CAROUSEL
+   ========================================================= */
+
+.nx-cert-carousel-viewport {
+  position: relative;
+  width: 100%;
+  overflow: hidden;
+  margin-bottom: 76px;
+  container-type: inline-size;
+}
+
+.nx-cert-carousel-track {
+  display: flex;
+  align-items: flex-start;
+  width: max-content;
+  gap: 0;
+  animation: nxInfiniteCertificateScroll 55s linear infinite;
+  will-change: transform;
+}
+
+.nx-cert-carousel-viewport:hover .nx-cert-carousel-track {
+  animation-play-state: paused;
+}
+
+/* Each group contains all 24 certificates in 3 rows */
+
+.nx-cert-loop-group {
+  display: grid;
+  grid-auto-flow: column;
+  grid-template-rows: repeat(3, minmax(0, auto));
+
+  grid-auto-columns: calc((100cqw - 100px) / 6);
+
+  column-gap: 20px;
+  row-gap: 24px;
+
+  width: max-content;
+  flex: 0 0 auto;
+  padding: 8px 0 14px;
+  box-sizing: border-box;
+}
+
+/* Seamless transition between original and duplicated group */
+
+@keyframes nxInfiniteCertificateScroll {
+  from {
+    transform: translateX(0);
+  }
+
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+/* ================= CERTIFICATE ITEMS ================= */
+
+.nx-cert-wall-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  cursor: pointer;
+  transition: transform 0.3s ease;
+  min-width: 0;
+  outline: none;
+}
+
+.nx-cert-wall-item:hover {
+  transform: translateY(-5px);
+}
+
+.nx-cert-wall-item:focus-visible {
+  outline: 2px solid #e60072;
+  outline-offset: 4px;
+  border-radius: 8px;
+}
+
+/* Certificate Frame */
+
+.nx-cert-thumb-frame {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 18 / 10;
+  border-radius: 8px;
+  border: 1.5px solid #ff1f8e;
+  background: #ffffff;
+  box-shadow: 0 8px 20px rgba(5, 7, 72, 0.05);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  box-sizing: border-box;
+  overflow: hidden;
+}
+
+/* Alternating Border Colors */
+
+.nx-cert-wall-item:nth-child(6n + 1) .nx-cert-thumb-frame {
+  border-color: #ff1f8e;
+}
+
+.nx-cert-wall-item:nth-child(6n + 2) .nx-cert-thumb-frame {
+  border-color: #673ab7;
+}
+
+.nx-cert-wall-item:nth-child(6n + 3) .nx-cert-thumb-frame {
+  border-color: #20c9e7;
+}
+
+.nx-cert-wall-item:nth-child(6n + 4) .nx-cert-thumb-frame {
+  border-color: #ff8a47;
+}
+
+.nx-cert-wall-item:nth-child(6n + 5) .nx-cert-thumb-frame {
+  border-color: #32248b;
+}
+
+.nx-cert-wall-item:nth-child(6n + 6) .nx-cert-thumb-frame {
+  border-color: #10b981;
+}
+
+.nx-cert-wall-item:hover .nx-cert-thumb-frame {
+  box-shadow: 0 14px 28px rgba(5, 7, 72, 0.13);
+}
+
+/* Certificate Images */
+
+.nx-cert-thumb-inner {
+  width: 100%;
+  height: 100%;
+  background: #eaf2fb;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.nx-cert-thumb-inner img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.35s ease;
+}
+
+.nx-cert-wall-item:hover .nx-cert-thumb-inner img {
+  transform: scale(1.04);
+}
+
+/* PDF Thumbnail */
+
+.nx-cert-pdf-thumb {
+  width: 100%;
+  height: 100%;
+  background: #ffffff;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+  color: #050748;
+  font-family: 'Poppins', sans-serif;
+  font-size: 11px;
+  font-weight: 700;
+}
+
+/* Certificate Caption */
+
+.nx-cert-wall-caption {
+  margin-top: 9px;
+  font-family: 'Open Sans', sans-serif;
+  font-size: 12px;
+  font-weight: 600;
+  color: #6a6a8e;
+  line-height: 1.3;
+  transition: color 0.25s ease;
+  word-break: break-word;
+}
+
+.nx-cert-wall-item:hover .nx-cert-wall-caption {
+  color: #e60072;
+}
+
+/* =========================================================
+   TESTIMONIAL SECTION — ORIGINAL DESIGN
+   ========================================================= */
+
+.nx-testimonial-wrapper {
+  display: grid;
+  grid-template-columns: minmax(0, 0.88fr) minmax(0, 1.12fr);
+  gap: 48px;
+  align-items: center;
+  background: #ffffff;
+  border-radius: 20px;
+  padding: 52px 48px;
+  box-shadow: 0 20px 55px rgba(5, 7, 72, 0.06);
+  border: 1px solid rgba(5, 7, 72, 0.06);
+}
+
+.nx-testimonial-left h3 {
+  font-family: 'Poppins', sans-serif;
+  font-size: clamp(24px, 2.8vw, 35px);
+  font-weight: 700;
+  color: #050748;
+  line-height: 1.25;
+  margin: 0 0 16px;
+}
+
+.nx-testimonial-left p {
+  font-family: 'Open Sans', sans-serif;
+  font-size: 15.5px;
+  line-height: 1.72;
+  color: #6a6a8e;
+  margin: 0 0 28px;
+}
+
+.nx-review-controls {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.nx-rev-arrow-btn {
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  border: 1.5px solid #dbe2ef;
+  background: #ffffff;
+  color: #050748;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: all 0.25s ease;
+}
+
+.nx-rev-arrow-btn:hover {
+  border-color: #ff1f8e;
+  background: #ff1f8e;
+  color: #ffffff;
+  transform: translateY(-2px);
+  box-shadow: 0 8px 18px rgba(255, 31, 142, 0.28);
+}
+
+.nx-luxury-quote-card {
+  position: relative;
+  background: #ffffff;
+  border-radius: 16px;
+  padding: 38px 38px 34px;
+  box-shadow: 0 14px 40px rgba(5, 7, 72, 0.07);
+  border: 1px solid #eef2f8;
+  overflow: hidden;
+  min-width: 0;
+}
+
+.nx-luxury-quote-card::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 4px;
+  background: linear-gradient(
+    90deg,
+    #ff1f8e 0%,
+    #673ab7 55%,
+    #20c9e7 100%
+  );
+}
+
+.nx-watermark-quote {
+  position: absolute;
+  top: 22px;
+  right: 28px;
+  opacity: 0.07;
+  pointer-events: none;
+}
+
+.nx-endorsement-category {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-family: 'Poppins', sans-serif;
+  font-size: 11.5px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.6px;
+  color: #e60072;
+  background: #fdf2f5;
+  padding: 4px 12px;
+  border-radius: 50px;
+  margin-bottom: 18px;
+}
+
+.nx-luxury-quote-text {
+  font-family: 'Open Sans', sans-serif;
+  font-size: 16.5px;
+  line-height: 1.8;
+  color: #1e2246;
+  font-weight: 400;
+  margin: 0 0 28px;
+  position: relative;
+  z-index: 2;
+}
+
+.nx-luxury-author-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 14px;
+  padding-top: 20px;
+  border-top: 1px solid #f1f4f9;
+}
+
+.nx-author-meta {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.nx-verified-emblem {
+  width: 44px;
+  height: 44px;
+  border-radius: 12px;
+  background: #fdf2f5;
+  color: #e60072;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.nx-author-meta h5 {
+  font-family: 'Poppins', sans-serif;
+  font-size: 16.5px;
+  font-weight: 700;
+  color: #050748;
+  margin: 0 0 2px;
+}
+
+.nx-author-meta span {
+  font-family: 'Open Sans', sans-serif;
+  font-size: 13.5px;
+  color: #6a6a8e;
+}
+
+.nx-review-dots {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+}
+
+.nx-rev-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  border: none;
+  background: #dce3f0;
+  cursor: pointer;
+  padding: 0;
+  transition: all 0.25s ease;
+}
+
+.nx-rev-dot.active {
+  width: 24px;
+  border-radius: 20px;
+  background: #ff1f8e;
+}
+
+/* =========================================================
+   CERTIFICATE POPUP — ORIGINAL DESIGN
+   ========================================================= */
+
+.nx-cert-modal-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(5, 7, 30, 0.78);
+  backdrop-filter: blur(5px);
+  z-index: 2900;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 16px;
+  box-sizing: border-box;
+}
+
+.nx-cert-modal-box {
+  position: relative;
+  width: 680px;
+  max-width: 92vw;
+  height: 480px;
+  max-height: 82vh;
+  background: #ffffff;
+  border-radius: 12px;
+  padding: 14px;
+  box-sizing: border-box;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.48);
+  border: 2px solid #ffffff;
+}
+
+.nx-cert-floating-close {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  border: none;
+  background: #050748;
+  color: #ffffff;
+  font-size: 21px;
+  line-height: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  z-index: 10;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.28);
+  transition: background 0.2s ease, transform 0.2s ease;
+}
+
+.nx-cert-floating-close:hover {
+  background: #ff1f8e;
+  transform: scale(1.08);
+}
+
+.nx-cert-modal-box img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  display: block;
+  border-radius: 6px;
+  background: #f8fafc;
+}
+
+.nx-cert-modal-box iframe {
+  width: 100%;
+  height: 100%;
+  border: none;
+  display: block;
+  border-radius: 6px;
+}
+
+/* =========================================================
+   TABLETS & SMALL LAPTOPS
+   4 COLUMNS × 3 ROWS VISIBLE
+   ========================================================= */
+
+@media (max-width: 1100px) {
+  .nx-cert-loop-group {
+    grid-auto-columns: calc((100cqw - 48px) / 4);
+    column-gap: 16px;
+    row-gap: 20px;
+  }
+
+  .nx-cert-carousel-track {
+    animation-duration: 48s;
+  }
+}
+
+@media (max-width: 992px) {
+  .nx-testimonial-wrapper {
+    grid-template-columns: 1fr;
+    gap: 32px;
+    padding: 38px 30px;
+  }
+}
+
+/* =========================================================
+   MOBILE
+   2 COLUMNS × 3 ROWS VISIBLE
+   ========================================================= */
+
+@media (max-width: 767px) {
+  .nx-review-section {
+    padding: 65px 0;
+  }
+
+  .nx-review-container {
+    padding: 0 12px;
+  }
+
+  .nx-review-header {
+    margin-bottom: 34px;
+  }
+
+  .nx-cert-carousel-viewport {
+    margin-bottom: 48px;
+  }
+
+  .nx-cert-loop-group {
+    grid-auto-columns: calc((100cqw - 8px) / 2);
+    column-gap: 8px;
+    row-gap: 12px;
+    padding: 5px 0 12px;
+  }
+
+  .nx-cert-carousel-track {
+    animation-duration: 38s;
+  }
+
+  .nx-cert-thumb-frame {
+    border-radius: 6px;
+    border-width: 1.2px;
+  }
+
+  .nx-cert-wall-caption {
+    margin-top: 5px;
+    font-size: 9.5px;
+    line-height: 1.2;
+  }
+
+  .nx-cert-modal-box {
+    width: 92vw;
+    height: 310px;
+    padding: 10px;
+    border-radius: 10px;
+  }
+
+  .nx-cert-floating-close {
+    width: 30px;
+    height: 30px;
+    font-size: 18px;
+    top: 8px;
+    right: 8px;
+  }
+
+  .nx-testimonial-wrapper {
+    padding: 26px 18px;
+    border-radius: 16px;
+  }
+
+  .nx-luxury-quote-card {
+    padding: 26px 18px 22px;
+  }
+
+  .nx-luxury-quote-text {
+    font-size: 14.5px;
+    line-height: 1.7;
+  }
+
+  .nx-luxury-author-footer {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
+
+/* =========================================================
+   EXTRA SMALL PHONES
+   ========================================================= */
+
+@media (max-width: 380px) {
+  .nx-cert-loop-group {
+    grid-auto-columns: calc((100cqw - 6px) / 2);
+    column-gap: 6px;
+    row-gap: 10px;
+  }
+
+  .nx-cert-wall-caption {
+    font-size: 8.5px;
+  }
+
+  .nx-cert-modal-box {
+    height: 265px;
+  }
+}
+
+/* =========================================================
+   ACCESSIBILITY
+   ========================================================= */
+
+@media (prefers-reduced-motion: reduce) {
+  .nx-cert-carousel-track {
+    animation: none;
+  }
+
+  .nx-cert-wall-item,
+  .nx-cert-thumb-inner img {
+    transition: none;
+  }
+}
+
+
+/* =========================================================
+   DARK MODE — CERTIFICATES & TESTIMONIALS
+   Original carousel, certificate images and animations preserved
+   ========================================================= */
+
+/* Main Section */
+:root[data-theme="dark"] .nx-review-section {
+  background: linear-gradient(
+    180deg,
+    #211923 0%,
+    #17151e 50%,
+    #101014 100%
+  );
+}
+
+/* Section Heading */
+:root[data-theme="dark"] .nx-review-title {
+  color: #f5f2f5;
+}
+
+:root[data-theme="dark"] .nx-review-title span {
+  color: #ff5b9f;
+}
+
+/* Section Subtitle */
+:root[data-theme="dark"] .nx-review-subtitle {
+  color: #b9b3c0;
+}
+
+/* Certificate Frames */
+:root[data-theme="dark"] .nx-cert-thumb-frame {
+  background: #252530;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+}
+
+:root[data-theme="dark"] .nx-cert-wall-item:hover .nx-cert-thumb-frame {
+  box-shadow: 0 14px 28px rgba(0, 0, 0, 0.45);
+}
+
+/* Certificate Image Background */
+:root[data-theme="dark"] .nx-cert-thumb-inner {
+  background: #252530;
+}
+
+/* PDF Thumbnail — White Preserved for Readability */
+:root[data-theme="dark"] .nx-cert-pdf-thumb {
+  background: #ffffff;
+  color: #050748;
+}
+
+/* Certificate Captions */
+:root[data-theme="dark"] .nx-cert-wall-caption {
+  color: #c0b9c9;
+}
+
+:root[data-theme="dark"] .nx-cert-wall-item:hover .nx-cert-wall-caption {
+  color: #ff6bad;
+}
+
+/* =========================================================
+   TESTIMONIAL SECTION
+   ========================================================= */
+
+/* Main Testimonial Wrapper */
+:root[data-theme="dark"] .nx-testimonial-wrapper {
+  background: linear-gradient(
+    145deg,
+    #22222d 0%,
+    #191922 100%
+  );
+  border-color: rgba(255, 255, 255, 0.08);
+  box-shadow: 0 20px 55px rgba(0, 0, 0, 0.3);
+}
+
+/* Left Content */
+:root[data-theme="dark"] .nx-testimonial-left h3 {
+  color: #ffffff;
+}
+
+:root[data-theme="dark"] .nx-testimonial-left p {
+  color: #b9b3c0;
+}
+
+/* Previous / Next Buttons */
+:root[data-theme="dark"] .nx-rev-arrow-btn {
+  background: #292936;
+  border-color: #414150;
+  color: #f5f2f5;
+}
+
+:root[data-theme="dark"] .nx-rev-arrow-btn:hover {
+  background: #ff1f8e;
+  border-color: #ff1f8e;
+  color: #ffffff;
+}
+
+/* Testimonial Quote Card */
+:root[data-theme="dark"] .nx-luxury-quote-card {
+  background: #191922;
+  border-color: #353541;
+  box-shadow: 0 14px 40px rgba(0, 0, 0, 0.3);
+}
+
+/* Category Badge */
+:root[data-theme="dark"] .nx-endorsement-category {
+  background: rgba(230, 0, 114, 0.16);
+  color: #ff75ad;
+}
+
+/* Quote Text */
+:root[data-theme="dark"] .nx-luxury-quote-text {
+  color: #e9e4ef;
+}
+
+/* Author Divider */
+:root[data-theme="dark"] .nx-luxury-author-footer {
+  border-top-color: rgba(255, 255, 255, 0.12);
+}
+
+/* Author Icon */
+:root[data-theme="dark"] .nx-verified-emblem {
+  background: rgba(230, 0, 114, 0.16);
+  color: #ff75ad;
+}
+
+/* Author Name */
+:root[data-theme="dark"] .nx-author-meta h5 {
+  color: #ffffff;
+}
+
+/* Author Designation */
+:root[data-theme="dark"] .nx-author-meta span {
+  color: #b9b3c0;
+}
+
+/* Testimonial Navigation Dots */
+:root[data-theme="dark"] .nx-rev-dot {
+  background: #484858;
+}
+
+:root[data-theme="dark"] .nx-rev-dot.active {
+  background: #ff4788;
+}
+
+/* =========================================================
+   CERTIFICATE POPUP
+   ========================================================= */
+
+/* Popup Container */
+:root[data-theme="dark"] .nx-cert-modal-box {
+  background: #191922;
+  border-color: #353541;
+}
+
+/* Close Button */
+:root[data-theme="dark"] .nx-cert-floating-close {
+  background: #292936;
+  color: #ffffff;
+}
+
+:root[data-theme="dark"] .nx-cert-floating-close:hover {
+  background: #ff1f8e;
+}
+
+/* Certificate Image — Original Appearance Preserved */
+:root[data-theme="dark"] .nx-cert-modal-box img {
+  background: #f8fafc;
+}
+
+/* PDF Viewer */
+:root[data-theme="dark"] .nx-cert-modal-box iframe {
+  background: #ffffff;
+}

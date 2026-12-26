@@ -1,0 +1,1031 @@
+
+/* =====================================================================
+   NIWAX WORK SECTION — RESPONSIVE CSS
+   Existing UI + Thin Gradient Border + JSX Matched Modal
+   ===================================================================== */
+
+.nx-work-section {
+  position: relative;
+  padding: 100px 0 95px;
+  background-color: #ffffff;
+  background-image: radial-gradient(#e6eaf4 1.2px, transparent 1.2px);
+  background-size: 28px 28px;
+  overflow-x: hidden;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.nx-work-section *,
+.nx-work-section *::before,
+.nx-work-section *::after {
+  box-sizing: border-box;
+}
+
+.nx-work-container {
+  max-width: 1180px;
+  width: 100%;
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+/* =========================================================
+   SECTION HEADER
+   ========================================================= */
+
+.nx-work-header {
+  text-align: center;
+  margin-bottom: 54px;
+}
+
+.nx-work-kicker {
+  display: block;
+  font-family: 'Poppins', sans-serif;
+  font-size: 14px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  color: #e60072;
+  margin-bottom: 10px;
+}
+
+.nx-work-title {
+  font-family: 'Poppins', sans-serif;
+  font-size: clamp(28px, 3.4vw, 40px);
+  font-weight: 700;
+  color: #050748;
+  margin: 0;
+  line-height: 1.25;
+}
+
+/* =========================================================
+   PROJECT ROWS — ASYMMETRIC GRID
+   ========================================================= */
+
+.nx-work-rows {
+  display: flex;
+  flex-direction: column;
+  gap: 44px;
+}
+
+.nx-work-row-wide-left {
+  display: grid;
+  grid-template-columns: minmax(0, 2.08fr) minmax(0, 1fr);
+  gap: 32px;
+}
+
+.nx-work-row-wide-right {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 2.08fr);
+  gap: 32px;
+}
+
+/* =========================================================
+   PROJECT CARD
+   ========================================================= */
+
+.nx-work-card {
+  min-width: 0;
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  transition: transform 0.35s ease;
+}
+
+.nx-work-card:hover {
+  transform: translateY(-5px);
+}
+
+/* =========================================================
+   PROJECT MEDIA FRAME
+   Thin 3px Gradient Border
+   ========================================================= */
+
+.nx-work-media-box {
+  position: relative;
+  width: 100%;
+  height: 380px;
+  padding: 3px;
+  border-radius: 14px;
+  background: linear-gradient(
+    135deg,
+    #ff1f8e 0%,
+    #673ab7 50%,
+    #20c9e7 100%
+  );
+  box-shadow: 0 14px 34px rgba(5, 7, 72, 0.1);
+  transition: box-shadow 0.35s ease, background 0.35s ease;
+  overflow: hidden;
+}
+
+.nx-work-card:nth-child(even) .nx-work-media-box {
+  background: linear-gradient(
+    135deg,
+    #20c9e7 0%,
+    #ffbd84 50%,
+    #ff1f8e 100%
+  );
+}
+
+.nx-work-card:hover .nx-work-media-box {
+  box-shadow: 0 22px 48px rgba(255, 31, 142, 0.24);
+}
+
+.nx-work-media-box video {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 11px;
+  display: block;
+  background: #eaf1fb;
+  transition: transform 0.45s ease;
+}
+
+.nx-work-card:hover .nx-work-media-box video {
+  transform: scale(1.02);
+}
+
+/* =========================================================
+   VIEW DETAILS PILL
+   ========================================================= */
+
+.nx-work-hover-pill {
+  position: absolute;
+  bottom: 16px;
+  right: 16px;
+  background: rgba(5, 7, 72, 0.85);
+  color: #ffffff;
+  font-family: 'Poppins', sans-serif;
+  font-size: 12px;
+  font-weight: 600;
+  padding: 8px 18px;
+  border-radius: 50px;
+  backdrop-filter: blur(4px);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  z-index: 2;
+  transition: background 0.25s ease;
+}
+
+.nx-work-card:hover .nx-work-hover-pill {
+  background: #ff1f8e;
+}
+
+/* =========================================================
+   PROJECT CAPTION
+   ========================================================= */
+
+.nx-work-caption {
+  padding-top: 18px;
+}
+
+.nx-work-caption h4 {
+  font-family: 'Poppins', sans-serif;
+  font-size: 20px;
+  font-weight: 700;
+  color: #050748;
+  margin: 0 0 4px;
+  line-height: 1.3;
+  transition: color 0.25s ease;
+}
+
+.nx-work-card:hover .nx-work-caption h4 {
+  color: #e60072;
+}
+
+.nx-work-caption p {
+  font-family: 'Open Sans', sans-serif;
+  font-size: 15px;
+  color: #6a6a8e;
+  margin: 0;
+  line-height: 1.6;
+}
+
+/* =========================================================
+   GITHUB FOOTER BUTTON
+   ========================================================= */
+
+.nx-work-footer-cta {
+  margin-top: 56px;
+  text-align: center;
+}
+
+.nx-github-all-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  padding: 14px 32px;
+  border-radius: 50px;
+  background: linear-gradient(
+    90deg,
+    #ff1f8e 0%,
+    #f92c8b 65%,
+    #ff5e9c 100%
+  );
+  color: #ffffff;
+  font-family: 'Poppins', sans-serif;
+  font-size: 15px;
+  font-weight: 600;
+  text-decoration: none;
+  box-shadow: 0 12px 26px rgba(255, 31, 142, 0.32);
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.nx-github-all-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 16px 32px rgba(255, 31, 142, 0.44);
+  color: #ffffff;
+}
+
+/* =========================================================
+   PROJECT DETAILS MODAL OVERLAY
+   ========================================================= */
+
+.nx-proj-modal-overlay {
+  position: fixed;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  height: 100dvh;
+  background: rgba(5, 7, 30, 0.82);
+  backdrop-filter: blur(5px);
+  -webkit-backdrop-filter: blur(5px);
+  z-index: 2800;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 16px;
+  overflow-y: auto;
+}
+
+/* =========================================================
+   MODAL CARD
+   ========================================================= */
+
+.nx-proj-modal-card {
+  background: #ffffff;
+  width: 100%;
+  max-width: 820px;
+  max-height: 92vh;
+  max-height: 92dvh;
+  border-radius: 14px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  box-shadow: 0 28px 70px rgba(0, 0, 0, 0.45);
+  animation: nxModalEnter 0.25s ease;
+}
+
+@keyframes nxModalEnter {
+  from {
+    opacity: 0;
+    transform: translateY(15px) scale(0.98);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+/* =========================================================
+   MODAL HEADER
+   Matches JSX: .nx-proj-modal-header
+   ========================================================= */
+
+.nx-proj-modal-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 16px 24px;
+  background: #fdf2f5;
+  border-bottom: 1px solid #f1d5de;
+  flex-shrink: 0;
+}
+
+.nx-proj-modal-header h3 {
+  font-family: 'Poppins', sans-serif;
+  font-size: clamp(16px, 2vw, 20px);
+  font-weight: 700;
+  color: #050748;
+  margin: 0;
+  line-height: 1.4;
+}
+
+.nx-proj-modal-header button {
+  flex-shrink: 0;
+  width: 34px;
+  height: 34px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: transparent;
+  border: none;
+  font-family: Arial, sans-serif;
+  font-size: 28px;
+  line-height: 1;
+  color: #64748b;
+  cursor: pointer;
+  transition: color 0.25s ease, transform 0.25s ease;
+}
+
+.nx-proj-modal-header button:hover {
+  color: #e60072;
+  transform: rotate(90deg);
+}
+
+/* =========================================================
+   MODAL BODY
+   ========================================================= */
+
+.nx-proj-modal-body {
+  padding: 24px 28px 28px;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+}
+
+/* Modal Video */
+
+.nx-proj-modal-body video {
+  width: 100%;
+  max-height: 430px;
+  aspect-ratio: 16 / 9;
+  object-fit: contain;
+  background: #0a0c1d;
+  border-radius: 10px;
+  display: block;
+  margin-bottom: 20px;
+}
+
+/* Project Subtitle */
+
+.nx-proj-modal-body h4 {
+  font-family: 'Poppins', sans-serif;
+  font-size: 17px;
+  font-weight: 700;
+  color: #050748;
+  margin: 0 0 14px;
+  line-height: 1.5;
+}
+
+/* =========================================================
+   PROJECT HIGHLIGHTS
+   Matches JSX: .nx-proj-modal-highlights
+   ========================================================= */
+
+.nx-proj-modal-highlights {
+  margin-bottom: 22px;
+}
+
+.nx-proj-modal-highlights p {
+  position: relative;
+  font-family: 'Open Sans', sans-serif;
+  font-size: 14px;
+  line-height: 1.75;
+  color: #52527a;
+  margin: 0 0 10px;
+  padding-left: 18px;
+}
+
+.nx-proj-modal-highlights p::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: 9px;
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: #e60072;
+}
+
+/* =========================================================
+   TECHNOLOGIES USED
+   Matches JSX: .nx-proj-modal-tech
+   ========================================================= */
+
+.nx-proj-modal-tech {
+  margin-bottom: 24px;
+}
+
+.nx-proj-modal-tech h4 {
+  font-family: 'Poppins', sans-serif;
+  font-size: 15px;
+  font-weight: 700;
+  color: #050748;
+  margin: 0 0 12px;
+}
+
+.nx-proj-modal-tech > div {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+}
+
+.nx-proj-modal-tech span {
+  display: inline-flex;
+  align-items: center;
+  font-family: 'Poppins', sans-serif;
+  font-size: 12px;
+  font-weight: 600;
+  color: #050748;
+  background: #f1f5f9;
+  padding: 6px 13px;
+  border-radius: 6px;
+  line-height: 1.5;
+}
+
+/* =========================================================
+   MODAL ACTION LINKS
+   Matches JSX: .nx-proj-modal-links
+   ========================================================= */
+
+.nx-proj-modal-links {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 14px;
+  padding-top: 4px;
+}
+
+.nx-proj-modal-links a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: 44px;
+  padding: 12px 26px;
+  border-radius: 50px;
+  font-family: 'Poppins', sans-serif;
+  font-size: 14px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: transform 0.25s ease, box-shadow 0.25s ease,
+    background 0.25s ease, color 0.25s ease;
+}
+
+/* Live Project Demo */
+
+.nx-proj-modal-links a:first-child {
+  background: linear-gradient(
+    90deg,
+    #ff1f8e 0%,
+    #f92c8b 65%,
+    #ff5e9c 100%
+  );
+  color: #ffffff;
+  box-shadow: 0 10px 22px rgba(255, 31, 142, 0.3);
+}
+
+.nx-proj-modal-links a:first-child:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 14px 28px rgba(255, 31, 142, 0.42);
+  color: #ffffff;
+}
+
+/* GitHub / Documentation */
+
+.nx-proj-modal-links a:last-child {
+  background: linear-gradient(90deg, #32248b 0%, #050748 100%);
+  color: #ffffff;
+  border: 2px solid #050748;
+  box-shadow: 0 10px 22px rgba(5, 7, 72, 0.22);
+}
+
+.nx-proj-modal-links a:last-child:hover {
+  background: #ffffff;
+  color: #050748;
+  transform: translateY(-2px);
+  box-shadow: 0 14px 26px rgba(5, 7, 72, 0.18);
+}
+
+/* =========================================================
+   LARGE DESKTOP — 1200px+
+   ========================================================= */
+
+@media (min-width: 1400px) {
+  .nx-work-container {
+    max-width: 1280px;
+  }
+
+  .nx-work-media-box {
+    height: 410px;
+  }
+}
+
+/* =========================================================
+   LAPTOP — 993px TO 1199px
+   ========================================================= */
+
+@media (max-width: 1199px) {
+  .nx-work-container {
+    max-width: 1080px;
+  }
+
+  .nx-work-media-box {
+    height: 330px;
+  }
+
+  .nx-work-row-wide-left,
+  .nx-work-row-wide-right {
+    gap: 26px;
+  }
+}
+
+/* =========================================================
+   TABLET LANDSCAPE — 768px TO 992px
+   ========================================================= */
+
+@media (max-width: 992px) {
+  .nx-work-section {
+    padding: 80px 0;
+  }
+
+  .nx-work-header {
+    margin-bottom: 42px;
+  }
+
+  .nx-work-row-wide-left,
+  .nx-work-row-wide-right {
+    grid-template-columns: 1fr 1fr;
+    gap: 22px;
+  }
+
+  .nx-work-media-box {
+    height: 280px;
+  }
+
+  .nx-work-caption h4 {
+    font-size: 18px;
+  }
+
+  .nx-work-rows {
+    gap: 36px;
+  }
+}
+
+/* =========================================================
+   TABLET PORTRAIT — 576px TO 767px
+   ========================================================= */
+
+@media (max-width: 767px) {
+  .nx-work-section {
+    padding: 70px 0;
+  }
+
+  .nx-work-container {
+    padding: 0 20px;
+  }
+
+  .nx-work-header {
+    margin-bottom: 38px;
+  }
+
+  .nx-work-rows {
+    gap: 34px;
+  }
+
+  .nx-work-row-wide-left,
+  .nx-work-row-wide-right {
+    grid-template-columns: 1fr;
+    gap: 32px;
+  }
+
+  .nx-work-media-box {
+    height: auto;
+    aspect-ratio: 16 / 9;
+    min-height: 220px;
+    max-height: 380px;
+  }
+
+  .nx-work-caption {
+    padding-top: 14px;
+  }
+
+  .nx-work-caption h4 {
+    font-size: 19px;
+  }
+
+  .nx-work-caption p {
+    font-size: 14px;
+  }
+
+  .nx-work-footer-cta {
+    margin-top: 42px;
+  }
+
+  .nx-proj-modal-card {
+    max-width: 620px;
+  }
+
+  .nx-proj-modal-body {
+    padding: 20px;
+  }
+}
+
+/* =========================================================
+   MOBILE — 481px TO 575px
+   ========================================================= */
+
+@media (max-width: 575px) {
+  .nx-work-section {
+    padding: 60px 0;
+  }
+
+  .nx-work-container {
+    padding: 0 16px;
+  }
+
+  .nx-work-header {
+    margin-bottom: 32px;
+  }
+
+  .nx-work-title {
+    font-size: clamp(25px, 7vw, 32px);
+  }
+
+  .nx-work-kicker {
+    font-size: 12px;
+  }
+
+  .nx-work-rows {
+    gap: 30px;
+  }
+
+  .nx-work-row-wide-left,
+  .nx-work-row-wide-right {
+    gap: 28px;
+  }
+
+  .nx-work-media-box {
+    min-height: 190px;
+    border-radius: 12px;
+  }
+
+  .nx-work-media-box video {
+    border-radius: 9px;
+  }
+
+  .nx-work-hover-pill {
+    bottom: 10px;
+    right: 10px;
+    font-size: 10px;
+    padding: 7px 12px;
+  }
+
+  .nx-work-caption h4 {
+    font-size: 17px;
+  }
+
+  .nx-work-caption p {
+    font-size: 13px;
+  }
+
+  .nx-github-all-btn {
+    width: 100%;
+    padding: 13px 18px;
+    font-size: 13px;
+  }
+
+  /* Modal */
+
+  .nx-proj-modal-overlay {
+    padding: 12px;
+    align-items: center;
+  }
+
+  .nx-proj-modal-card {
+    max-height: 94vh;
+    max-height: 94dvh;
+    border-radius: 12px;
+  }
+
+  .nx-proj-modal-header {
+    padding: 13px 16px;
+  }
+
+  .nx-proj-modal-header h3 {
+    font-size: 15px;
+  }
+
+  .nx-proj-modal-body {
+    padding: 16px;
+  }
+
+  .nx-proj-modal-body video {
+    border-radius: 8px;
+    margin-bottom: 16px;
+  }
+
+  .nx-proj-modal-body h4 {
+    font-size: 15px;
+  }
+
+  .nx-proj-modal-highlights p {
+    font-size: 13px;
+  }
+
+  .nx-proj-modal-tech span {
+    font-size: 11px;
+    padding: 5px 10px;
+  }
+
+  .nx-proj-modal-links {
+    gap: 10px;
+  }
+
+  .nx-proj-modal-links a {
+    font-size: 12px;
+    padding: 11px 17px;
+  }
+}
+
+/* =========================================================
+   SMALL MOBILE — 360px TO 480px
+   ========================================================= */
+
+@media (max-width: 480px) {
+  .nx-work-section {
+    padding: 52px 0;
+  }
+
+  .nx-work-container {
+    padding: 0 14px;
+  }
+
+  .nx-work-media-box {
+    min-height: 175px;
+    border-radius: 11px;
+  }
+
+  .nx-work-hover-pill {
+    bottom: 8px;
+    right: 8px;
+    padding: 6px 10px;
+    font-size: 9px;
+  }
+
+  .nx-work-caption h4 {
+    font-size: 16px;
+  }
+
+  .nx-work-caption p {
+    font-size: 12px;
+  }
+
+  .nx-github-all-btn {
+    font-size: 12px;
+    padding: 12px 14px;
+  }
+
+  .nx-proj-modal-overlay {
+    padding: 9px;
+  }
+
+  .nx-proj-modal-card {
+    max-height: 95vh;
+    max-height: 95dvh;
+  }
+
+  .nx-proj-modal-header {
+    padding: 12px 14px;
+  }
+
+  .nx-proj-modal-header h3 {
+    font-size: 14px;
+  }
+
+  .nx-proj-modal-body {
+    padding: 14px;
+  }
+
+  .nx-proj-modal-links {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .nx-proj-modal-links a {
+    width: 100%;
+    min-height: 42px;
+  }
+}
+
+/* =========================================================
+   EXTRA SMALL MOBILE — BELOW 360px
+   ========================================================= */
+
+@media (max-width: 359px) {
+  .nx-work-container {
+    padding: 0 11px;
+  }
+
+  .nx-work-title {
+    font-size: 24px;
+  }
+
+  .nx-work-media-box {
+    min-height: 155px;
+  }
+
+  .nx-work-hover-pill {
+    font-size: 8px;
+    padding: 5px 8px;
+  }
+
+  .nx-work-caption h4 {
+    font-size: 15px;
+  }
+
+  .nx-proj-modal-overlay {
+    padding: 6px;
+  }
+
+  .nx-proj-modal-header {
+    padding: 10px 12px;
+  }
+
+  .nx-proj-modal-body {
+    padding: 12px;
+  }
+
+  .nx-proj-modal-tech > div {
+    gap: 6px;
+  }
+
+  .nx-proj-modal-tech span {
+    font-size: 10px;
+    padding: 5px 8px;
+  }
+}
+
+/* =========================================================
+   LANDSCAPE MOBILE
+   ========================================================= */
+
+@media (max-height: 500px) and (orientation: landscape) {
+  .nx-proj-modal-overlay {
+    align-items: flex-start;
+  }
+
+  .nx-proj-modal-card {
+    max-height: 96vh;
+    max-height: 96dvh;
+  }
+
+  .nx-proj-modal-body video {
+    max-height: 220px;
+  }
+}
+
+/* =========================================================
+   ACCESSIBILITY — REDUCED MOTION
+   ========================================================= */
+
+@media (prefers-reduced-motion: reduce) {
+  .nx-work-card,
+  .nx-work-media-box,
+  .nx-work-media-box video,
+  .nx-work-hover-pill,
+  .nx-work-caption h4,
+  .nx-github-all-btn,
+  .nx-proj-modal-card,
+  .nx-proj-modal-links a {
+    animation: none !important;
+    transition: none !important;
+  }
+}
+
+
+/* =========================================================
+   DARK MODE — WORK / PROJECTS SECTION
+   Original project layout, video and animations preserved
+   ========================================================= */
+
+/* Main Section */
+:root[data-theme="dark"] .nx-work-section {
+  background-color: #101014;
+  background-image: radial-gradient(
+    #35313e 1.2px,
+    transparent 1.2px
+  );
+}
+
+/* Section Heading */
+:root[data-theme="dark"] .nx-work-title {
+  color: #f5f2f5;
+}
+
+/* Project Media */
+:root[data-theme="dark"] .nx-work-media-box {
+  box-shadow: 0 14px 34px rgba(0, 0, 0, 0.35);
+}
+
+/* Project Video Background */
+:root[data-theme="dark"] .nx-work-media-box video {
+  background: #181820;
+}
+
+/* Project Captions */
+:root[data-theme="dark"] .nx-work-caption h4 {
+  color: #f5f2f5;
+}
+
+:root[data-theme="dark"] .nx-work-caption p {
+  color: #b9b3c0;
+}
+
+:root[data-theme="dark"] .nx-work-card:hover .nx-work-caption h4 {
+  color: #ff5b9f;
+}
+
+/* View Details Pill — Original Hover Preserved */
+:root[data-theme="dark"] .nx-work-hover-pill {
+  background: rgba(15, 15, 25, 0.9);
+}
+
+/* GitHub Button — Original Gradient Preserved */
+:root[data-theme="dark"] .nx-github-all-btn {
+  color: #ffffff;
+}
+
+/* =========================================================
+   PROJECT DETAILS MODAL
+   ========================================================= */
+
+/* Modal Card */
+:root[data-theme="dark"] .nx-proj-modal-card {
+  background: #191922;
+}
+
+/* Modal Header */
+:root[data-theme="dark"] .nx-proj-modal-header {
+  background: #29202c;
+  border-bottom-color: rgba(255, 255, 255, 0.12);
+}
+
+:root[data-theme="dark"] .nx-proj-modal-header h3 {
+  color: #ffffff;
+}
+
+:root[data-theme="dark"] .nx-proj-modal-header button {
+  color: #c4bdca;
+}
+
+:root[data-theme="dark"] .nx-proj-modal-header button:hover {
+  color: #ff5b9f;
+}
+
+/* Modal Video */
+:root[data-theme="dark"] .nx-proj-modal-body video {
+  background: #0a0c1d;
+}
+
+/* Project Subtitle */
+:root[data-theme="dark"] .nx-proj-modal-body h4 {
+  color: #f5f2f5;
+}
+
+/* Project Highlights */
+:root[data-theme="dark"] .nx-proj-modal-highlights p {
+  color: #c0b9c9;
+}
+
+/* Highlight Bullet */
+:root[data-theme="dark"] .nx-proj-modal-highlights p::before {
+  background: #ff5b9f;
+}
+
+/* Technologies Heading */
+:root[data-theme="dark"] .nx-proj-modal-tech h4 {
+  color: #ffffff;
+}
+
+/* Technology Tags */
+:root[data-theme="dark"] .nx-proj-modal-tech span {
+  background: #292936;
+  color: #e9e4ef;
+}
+
+/* Modal Action Links — Original Gradients Preserved */
+:root[data-theme="dark"] .nx-proj-modal-links a:first-child {
+  color: #ffffff;
+}
+
+:root[data-theme="dark"] .nx-proj-modal-links a:last-child {
+  background: linear-gradient(
+    90deg,
+    #32248b 0%,
+    #050748 100%
+  );
+  color: #ffffff;
+  border-color: #5147a8;
+}
+
+:root[data-theme="dark"] .nx-proj-modal-links a:last-child:hover {
+  background: #292936;
+  color: #ffffff;
+  border-color: #ff4788;
+}

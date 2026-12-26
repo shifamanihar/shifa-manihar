@@ -1,0 +1,34 @@
+ 
+/* =========================================
+   GLOBAL DARK MODE
+   ========================================= */
+
+:root {
+  color-scheme: light;
+}
+
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --bg-primary: #101014;
+  --bg-secondary: #181820;
+  --bg-card: #20202a;
+  --text-primary: #f5f2f5;
+  --text-secondary: #b9b3c0;
+  --border-color: rgba(255, 255, 255, 0.12);
+}
+
+/* Smooth theme transition */
+html,
+body,
+#root {
+  min-height: 100%;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+html[data-theme="dark"] body {
+  background-color: var(--bg-primary);
+  color: var(--text-primary);
+}

@@ -1,0 +1,558 @@
+
+/* =====================================================================
+   SHIFNEX TECHNOLOGIES - SKILLS SECTION
+   Responsive Design: Desktop, Laptop, Tablet & Mobile
+   Based on the exact new Skill.jsx class names
+   ===================================================================== */
+
+.nx-skill-section,
+.nx-skill-section * {
+  box-sizing: border-box;
+}
+
+.nx-skill-section {
+  position: relative;
+  width: 100%;
+  padding: clamp(55px, 7vw, 95px) 0;
+  background: linear-gradient(
+    180deg,
+    #ffffff 0%,
+    #fff5f8 50%,
+    #fafbff 100%
+  );
+  overflow-x: clip;
+}
+
+.nx-skill-container {
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+/* ================= SECTION HEADER ================= */
+
+.nx-skill-header {
+  width: 100%;
+  max-width: 720px;
+  margin: 0 auto 38px;
+  text-align: center;
+}
+
+.nx-skill-kicker {
+  display: block;
+  margin-bottom: 10px;
+  color: #e60072;
+  font-family: 'Poppins', sans-serif;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+}
+
+.nx-skill-title {
+  margin: 0 0 13px;
+  color: #050748;
+  font-family: 'Poppins', sans-serif;
+  font-size: clamp(27px, 3.5vw, 40px);
+  font-weight: 700;
+  line-height: 1.25;
+  overflow-wrap: anywhere;
+}
+
+.nx-skill-title span {
+  color: #e60072;
+}
+
+.nx-skill-subtitle {
+  max-width: 680px;
+  margin: 0 auto;
+  color: #6a6a8e;
+  font-family: 'Open Sans', sans-serif;
+  font-size: 15px;
+  line-height: 1.7;
+}
+
+/* ================= FILTER TABS ================= */
+
+.nx-skill-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  width: 100%;
+  margin: 0 auto 42px;
+}
+
+.nx-skill-tab-btn {
+  min-height: 42px;
+  padding: 10px 21px;
+  border: 1.5px solid #e2e8f0;
+  border-radius: 50px;
+  background: #ffffff;
+  color: #050748;
+  font-family: 'Poppins', sans-serif;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  white-space: nowrap;
+  box-shadow: 0 5px 16px rgba(5, 7, 72, 0.04);
+  transition: all 0.25s ease;
+}
+
+.nx-skill-tab-btn:hover {
+  border-color: #ff1f8e;
+  color: #e60072;
+  transform: translateY(-2px);
+}
+
+.nx-skill-tab-btn.active {
+  border-color: transparent;
+  background: linear-gradient(
+    90deg,
+    #ff1f8e 0%,
+    #f92c8b 65%,
+    #ff5e9c 100%
+  );
+  color: #ffffff;
+  box-shadow: 0 9px 22px rgba(255, 31, 142, 0.25);
+}
+
+/* ================= SKILLS GRID ================= */
+
+.nx-skill-grid {
+  display: grid;
+  width: 100%;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 22px;
+  align-items: stretch;
+}
+
+/* ================= SKILL CARD ================= */
+
+.nx-skill-card {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  min-height: 245px;
+  padding: 22px 20px;
+  background: #ffffff;
+  border: 1px solid rgba(5, 7, 72, 0.07);
+  border-bottom: 3px solid #e2e8f0;
+  border-radius: 14px;
+  box-shadow: 0 10px 30px rgba(5, 7, 72, 0.055);
+  transition:
+    transform 0.3s ease,
+    box-shadow 0.3s ease,
+    border-color 0.3s ease;
+}
+
+.nx-skill-card:hover {
+  transform: translateY(-5px);
+  border-bottom-color: #ff1f8e;
+  box-shadow: 0 18px 38px rgba(5, 7, 72, 0.11);
+}
+
+/* ================= ICON ================= */
+
+.nx-skill-icon-box {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  width: 48px;
+  height: 48px;
+  margin-bottom: 15px;
+  border-radius: 12px;
+  transition: transform 0.3s ease;
+}
+
+.nx-skill-icon-box svg {
+  display: block;
+  width: 24px;
+  height: 24px;
+}
+
+.nx-skill-card:hover .nx-skill-icon-box {
+  transform: scale(1.07);
+}
+
+/* ================= CARD HEADING ================= */
+
+.nx-skill-card-content {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  min-width: 0;
+}
+
+.nx-skill-card-heading {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 7px;
+  margin-bottom: 10px;
+}
+
+.nx-skill-name {
+  min-width: 0;
+  margin: 0;
+  color: #050748;
+  font-family: 'Poppins', sans-serif;
+  font-size: 16px;
+  font-weight: 700;
+  line-height: 1.4;
+  overflow-wrap: anywhere;
+}
+
+.nx-skill-category {
+  display: inline-block;
+  padding: 4px 9px;
+  border-radius: 30px;
+  background: #fff0f6;
+  color: #e60072;
+  font-family: 'Open Sans', sans-serif;
+  font-size: 10px;
+  font-weight: 700;
+  line-height: 1.4;
+}
+
+/* ================= DESCRIPTION ================= */
+
+.nx-skill-description {
+  margin: 0 0 17px;
+  color: #77778f;
+  font-family: 'Open Sans', sans-serif;
+  font-size: 12.5px;
+  line-height: 1.65;
+}
+
+/* ================= PROFICIENCY ================= */
+
+.nx-skill-progress {
+  width: 100%;
+  margin-top: auto;
+}
+
+.nx-skill-progress-info {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  margin-bottom: 8px;
+  color: #050748;
+  font-family: 'Poppins', sans-serif;
+  font-size: 11.5px;
+  font-weight: 600;
+}
+
+.nx-skill-progress-info span:last-child {
+  color: #e60072;
+  font-weight: 700;
+}
+
+.nx-skill-bar {
+  width: 100%;
+  height: 7px;
+  overflow: hidden;
+  border-radius: 50px;
+  background: #eef2f8;
+}
+
+.nx-skill-bar-fill {
+  height: 100%;
+  border-radius: 50px;
+  background: linear-gradient(
+    90deg,
+    #673ab7 0%,
+    #e60072 100%
+  );
+  transition: width 0.6s ease;
+}
+
+/* ================= LARGE LAPTOP ================= */
+
+@media (max-width: 1100px) {
+  .nx-skill-container {
+    max-width: 100%;
+    padding: 0 28px;
+  }
+
+  .nx-skill-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 20px;
+  }
+
+  .nx-skill-card {
+    padding: 21px 18px;
+  }
+}
+
+/* ================= TABLETS ================= */
+
+@media (max-width: 767px) {
+  .nx-skill-section {
+    padding: 65px 0;
+  }
+
+  .nx-skill-container {
+    padding: 0 20px;
+  }
+
+  .nx-skill-header {
+    margin-bottom: 30px;
+  }
+
+  .nx-skill-subtitle {
+    font-size: 14px;
+  }
+
+  .nx-skill-tabs {
+    gap: 9px;
+    margin-bottom: 32px;
+  }
+
+  .nx-skill-tab-btn {
+    min-height: 39px;
+    padding: 9px 15px;
+    font-size: 12px;
+  }
+
+  .nx-skill-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 16px;
+  }
+
+  .nx-skill-card {
+    min-height: 235px;
+    padding: 19px 16px;
+  }
+
+  .nx-skill-name {
+    font-size: 15px;
+  }
+}
+
+/* ================= MOBILE ================= */
+
+@media (max-width: 480px) {
+  .nx-skill-section {
+    padding: 52px 0;
+  }
+
+  .nx-skill-container {
+    padding: 0 15px;
+  }
+
+  .nx-skill-header {
+    margin-bottom: 25px;
+  }
+
+  .nx-skill-kicker {
+    font-size: 11px;
+    letter-spacing: 1.2px;
+  }
+
+  .nx-skill-title {
+    font-size: clamp(25px, 7vw, 31px);
+    line-height: 1.3;
+  }
+
+  .nx-skill-subtitle {
+    font-size: 13px;
+    line-height: 1.65;
+  }
+
+  .nx-skill-tabs {
+    gap: 8px;
+    margin-bottom: 27px;
+  }
+
+  .nx-skill-tab-btn {
+    min-height: 37px;
+    padding: 8px 13px;
+    font-size: 11px;
+  }
+
+  .nx-skill-grid {
+    grid-template-columns: 1fr;
+    gap: 14px;
+  }
+
+  .nx-skill-card {
+    min-height: auto;
+    padding: 19px;
+  }
+
+  .nx-skill-icon-box {
+    width: 44px;
+    height: 44px;
+    margin-bottom: 12px;
+  }
+
+  .nx-skill-name {
+    font-size: 15px;
+  }
+
+  .nx-skill-description {
+    font-size: 12.5px;
+  }
+}
+
+/* ================= SMALL MOBILE ================= */
+
+@media (max-width: 360px) {
+  .nx-skill-container {
+    padding: 0 12px;
+  }
+
+  .nx-skill-title {
+    font-size: 24px;
+  }
+
+  .nx-skill-tab-btn {
+    padding: 8px 10px;
+    font-size: 10px;
+  }
+
+  .nx-skill-card {
+    padding: 16px;
+  }
+}
+
+/* ================= LARGE SCREENS ================= */
+
+@media (min-width: 1440px) {
+  .nx-skill-container {
+    max-width: 1280px;
+  }
+
+  .nx-skill-grid {
+    gap: 25px;
+  }
+}
+
+/* ================= ACCESSIBILITY ================= */
+
+@media (prefers-reduced-motion: reduce) {
+  .nx-skill-section *,
+  .nx-skill-section *::before,
+  .nx-skill-section *::after {
+    scroll-behavior: auto !important;
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+
+/* =========================================================
+   DARK MODE — SKILLS SECTION
+   Original grid, cards, gradients and animations preserved
+   ========================================================= */
+
+/* Main Section */
+:root[data-theme="dark"] .nx-skill-section {
+  background: linear-gradient(
+    180deg,
+    #101014 0%,
+    #19151e 50%,
+    #14141c 100%
+  );
+}
+
+/* Section Heading */
+:root[data-theme="dark"] .nx-skill-title {
+  color: #f5f2f5;
+}
+
+:root[data-theme="dark"] .nx-skill-title span {
+  color: #ff5b9f;
+}
+
+/* Subtitle */
+:root[data-theme="dark"] .nx-skill-subtitle {
+  color: #b9b3c0;
+}
+
+/* Filter Tabs */
+:root[data-theme="dark"] .nx-skill-tab-btn {
+  background: #22222d;
+  border-color: #383846;
+  color: #e9e4ef;
+  box-shadow: 0 5px 16px rgba(0, 0, 0, 0.2);
+}
+
+:root[data-theme="dark"] .nx-skill-tab-btn:hover {
+  border-color: #ff4788;
+  color: #ff6bad;
+}
+
+/* Active Tab — Original Pink Gradient Preserved */
+:root[data-theme="dark"] .nx-skill-tab-btn.active {
+  background: linear-gradient(
+    90deg,
+    #ff1f8e 0%,
+    #f92c8b 65%,
+    #ff5e9c 100%
+  );
+  color: #ffffff;
+  border-color: transparent;
+}
+
+/* Skill Cards */
+:root[data-theme="dark"] .nx-skill-card {
+  background: linear-gradient(
+    145deg,
+    #22222d 0%,
+    #1b1b25 100%
+  );
+  border-color: rgba(255, 255, 255, 0.08);
+  border-bottom-color: #414150;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.25);
+}
+
+:root[data-theme="dark"] .nx-skill-card:hover {
+  border-bottom-color: #ff1f8e;
+  box-shadow: 0 18px 38px rgba(0, 0, 0, 0.4);
+}
+
+/* Skill Names */
+:root[data-theme="dark"] .nx-skill-name {
+  color: #ffffff;
+}
+
+/* Category Labels */
+:root[data-theme="dark"] .nx-skill-category {
+  background: rgba(230, 0, 114, 0.16);
+  color: #ff6bad;
+}
+
+/* Skill Description */
+:root[data-theme="dark"] .nx-skill-description {
+  color: #b9b3c0;
+}
+
+/* Proficiency Information */
+:root[data-theme="dark"] .nx-skill-progress-info {
+  color: #e9e4ef;
+}
+
+:root[data-theme="dark"] .nx-skill-progress-info span:last-child {
+  color: #ff6bad;
+}
+
+/* Progress Track */
+:root[data-theme="dark"] .nx-skill-bar {
+  background: #393945;
+}
+
+/* Progress Fill — Original Purple-Pink Gradient Preserved */
+:root[data-theme="dark"] .nx-skill-bar-fill {
+  background: linear-gradient(
+    90deg,
+    #9b78ed 0%,
+    #ff4788 100%
+  );
+}
